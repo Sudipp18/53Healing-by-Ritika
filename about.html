@@ -1,0 +1,742 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Healing by Ritika</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo ritika.jpeg">
+    <!-- Tailwind via CDN with config loaded -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': 'var(--color-brand-primary)',
+                        'brand-primary-dark': 'var(--color-brand-primary-dark)',
+                        'surface-base': 'var(--color-surface-base)',
+                        'surface-card': 'var(--color-surface-card)',
+                        'text-heading': 'var(--color-text-heading)',
+                        'text-body': 'var(--color-text-body)',
+                        'accent-gold': 'var(--color-accent-gold)',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 10px 40px -10px rgba(31, 87, 71, 0.08)',
+                    },
+                    borderRadius: {
+                        'card': '1.5rem',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-surface-base text-text-body font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="header-sticky">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between relative">
+            <!-- Logo & Site Name -->
+            <a href="index.html" class="flex items-center gap-3 md:gap-4">
+                <div
+                    class="w-14 h-14 md:w-16 md:h-16 bg-surface-card rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                    <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain p-1"
+                        onerror="this.style.display='none'">
+                </div>
+                <span class="font-normal text-xl md:text-2xl text-text-heading">Healing by Ritika</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <!-- Services Dropdown -->
+                <div class="dropdown">
+                    <button class="nav-link flex items-center gap-1 focus:outline-none">
+                        Services <i class="fa-solid fa-chevron-down text-xs ml-1"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="services/physical-healing.html" class="dropdown-item">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html" class="dropdown-item">Emotional & Mental
+                            Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html" class="dropdown-item">Anxiety & Stress
+                            Relief</a>
+                        <a href="services/Prosperity & Business Healing.html" class="dropdown-item">Prosperity &
+                            Business
+                            Healing</a>
+                        <a href="services/Psychic Protection.html" class="dropdown-item">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html" class="dropdown-item">Relationship Healing</a>
+                        <a href="services/Space Clearing.html" class="dropdown-item">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html" class="dropdown-item">Aura & Chakra
+                            Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+
+            <!-- Book A Session Button -->
+            <div class="hidden md:block">
+                <a href="contact.html"
+                    class="btn-secondary !font-normal hover:!bg-[var(--color-brand-primary)] hover:!text-white transition-colors duration-300">
+                    Book A Session <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button id="hamburger-btn" class="md:hidden text-text-heading text-2xl p-2 focus:outline-none"
+                aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars w-6"></i>
+            </button>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <a href="index.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">Home</a>
+                <a href="about.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">About Us</a>
+
+                <div class="py-3 border-b border-gray-100">
+                    <span class="font-medium text-text-heading">Services</span>
+                    <div class="flex flex-col mt-2 pl-4 gap-3 border-l-2 border-brand-primary/20 ml-1">
+                        <a href="services/physical-healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Emotional & Mental Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Anxiety & Stress Relief</a>
+                        <a href="services/Prosperity & Business Healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Prosperity & Business Healing</a>
+                        <a href="services/Psychic Protection.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Relationship Healing</a>
+                        <a href="services/Space Clearing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Aura & Chakra Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">Blog</a>
+                <a href="contact.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">Contact
+                    Us</a>
+
+                <div class="pt-5 pb-2">
+                    <a href="contact.html" class="btn-primary w-full text-center justify-center">Book A Session</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow">
+
+        <!-- Page Banner -->
+        <section class="relative bg-[#FFF9EB] py-16 md:py-24 overflow-hidden">
+            <!-- Wavy bottom SVG -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+                <svg class="relative block w-full h-[40px] md:h-[60px]" data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path
+                        d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,115.35,192.11,98.68,237.45,86.29,279.73,71.21,321.39,56.44Z"
+                        fill="#FFFFFF"></path>
+                </svg>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1
+                    class="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--color-brand-primary)] mb-4 font-heading">
+                    About Us</h1>
+                <div class="flex items-center justify-center gap-2 text-sm md:text-base font-medium text-text-body">
+                    <a href="index.html" class="hover:text-[var(--color-brand-primary)] transition-colors">Home</a>
+                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                    <span class="text-[var(--color-brand-primary)]">About Us</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote & Hero Section -->
+        <section class="section-container pt-12 md:pt-20 lg:pt-24 pb-16 md:pb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+                <!-- Text Content (Left) -->
+                <div class="flex flex-col items-start order-2 lg:order-1">
+                    <blockquote class="mb-8 relative">
+                        <i
+                            class="fa-solid fa-quote-left text-4xl md:text-5xl text-[var(--color-brand-primary)] opacity-10 absolute -top-4 -left-6 md:-left-8"></i>
+                        <h2
+                            class="text-3xl md:text-4xl lg:text-5xl text-[var(--color-brand-primary)] font-heading leading-tight mb-6 relative z-10 font-bold">
+                            "Lock up your libraries if you like; but there is no gate, no lock, no bolt that you can set
+                            upon the freedom of my mind."
+                        </h2>
+                        <footer class="text-lg md:text-xl font-medium text-text-body italic flex items-center gap-4">
+                            <span class="w-12 h-[2px] bg-[var(--color-brand-primary)]"></span>
+                            Virginia Woolf
+                        </footer>
+                    </blockquote>
+
+                    <a href="contact.html" class="btn-primary mt-4">
+                        Book A Session <i class="fa-solid fa-chevron-right ml-1 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Illustration (Right) -->
+                <div
+                    class="relative w-full max-w-lg mx-auto lg:max-w-none order-1 lg:order-2 flex justify-center items-center">
+                    <!-- Soft background shape behind illustration -->
+                    <div
+                        class="absolute inset-0 bg-[#FFF9EB] rounded-full blur-2xl transform scale-90 z-0 aspect-square max-h-[450px] m-auto">
+                    </div>
+                    <img src="assets/images/about last.jpeg" alt="About Us Illustration"
+                        class="relative z-10 w-full h-auto object-contain max-h-[500px]"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 400 400\'><rect width=\'400\' height=\'400\' fill=\'none\'/><text x=\'200\' y=\'200\' font-family=\'sans-serif\' font-size=\'16\' text-anchor=\'middle\' fill=\'%234b5f57\'>About Illustration Placeholder</text></svg>'">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Info Cards & Our Story Section -->
+        <section class="section-container bg-surface-base border-t border-gray-100 pt-16 md:pt-24 pb-16 md:pb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 max-w-7xl mx-auto px-4 md:px-8">
+
+                <!-- Left Column: Info Cards (lg:col-span-5) -->
+                <div class="lg:col-span-5 flex flex-col gap-6">
+
+                    <!-- Card 1 -->
+                    <div
+                        class="accordion-item bg-surface-card p-6 md:p-8 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-100">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center text-[var(--color-brand-primary)] shrink-0">
+                                <i class="fa-solid fa-bullhorn text-xl"></i>
+                            </div>
+                            <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading">Our Motto</h3>
+                        </div>
+                        <p class="text-text-body text-base leading-relaxed mb-4">
+                            Your healing journey is deeply personal- and we honour that with care, presence, and
+                            understanding.
+                        </p>
+                        <button
+                            class="accordion-header text-[var(--color-brand-primary)] text-sm font-semibold flex items-center gap-2 focus:outline-none"
+                            aria-expanded="false">
+                            Read More
+                            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content text-text-body text-sm leading-relaxed"
+                            style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out; padding-bottom: 0;">
+                            <div class="pt-4 border-t border-gray-100 mt-4">
+                                <p class="font-medium mb-2 text-text-heading">We are here to:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Hold a safe, non-judgmental space for you</li>
+                                    <li>Support you at your own pace</li>
+                                    <li>Offer personalized, intuitive healing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="accordion-item bg-surface-card p-6 md:p-8 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-100">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center text-[var(--color-brand-primary)] shrink-0">
+                                <i class="fa-solid fa-bullseye text-xl"></i>
+                            </div>
+                            <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading">Our Mission</h3>
+                        </div>
+                        <p class="text-text-body text-base leading-relaxed mb-4">
+                            To help you release emotional weight, clear energetic blockages, and restore inner harmony
+                            -through gentle, compassionate healing.
+                            <button
+                                class="accordion-header text-[var(--color-brand-primary)] text-sm font-semibold flex items-center gap-2 focus:outline-none"
+                                aria-expanded="false">
+                                Read More
+                                <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+                            </button>
+                        <div class="accordion-content text-text-body text-sm leading-relaxed"
+                            style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out; padding-bottom: 0;">
+                            <div class="pt-4 border-t border-gray-100 mt-4">
+                                <p>We aim to be a guiding light for individuals navigating physical, emotional, and
+                                    energetic challenges, helping them uncover the strength that lies within. We work
+                                    collaboratively with you to foster lasting well-being and a renewed sense of
+                                    purpose.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="accordion-item bg-surface-card p-6 md:p-8 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-100">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center text-[var(--color-brand-primary)] shrink-0">
+                                <i class="fa-solid fa-eye text-xl"></i>
+                            </div>
+                            <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading">Our Vision</h3>
+                        </div>
+                        <p class="text-text-body text-base leading-relaxed mb-4">
+                            To create a world where people feel lighter within, calmer in their minds, and more
+                            connected to themselves.
+                        </p>
+                        <button
+                            class="accordion-header text-[var(--color-brand-primary)] text-sm font-semibold flex items-center gap-2 focus:outline-none"
+                            aria-expanded="false">
+                            Read More
+                            <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content text-text-body text-sm leading-relaxed"
+                            style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out; padding-bottom: 0;">
+                            <div class="pt-4 border-t border-gray-100 mt-4">
+                                <p>We envision a community that recognizes the power of energy and holistic health-a
+                                    world where spiritual and energetic wellness is seamlessly integrated into daily
+                                    life, empowering everyone to thrive authentically.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Our Story (lg:col-span-7) -->
+                <div class="lg:col-span-7 flex flex-col justify-start">
+                    <h2
+                        class="text-3xl md:text-4xl lg:text-5xl text-[var(--color-brand-primary)] font-heading font-bold mb-8">
+                        Our Story</h2>
+
+                    <div class="prose prose-lg text-text-body max-w-none space-y-6">
+                        <p>
+                            Healing is more than finding relief from pain-it's about rediscovering the strength,
+                            peace,
+                            and balance that already exist within you. At Healing by Ritika, we believe that every
+                            individual has the ability to heal when they receive the right guidance, support, and
+                            compassionate care.
+                        </p>
+                        <p>
+                            Ritika's journey into holistic healing began with a simple yet powerful purpose: to help
+                            people overcome emotional struggles, relationship challenges, stress, anxiety, grief, and
+                            life's uncertainties through a deeply personalized approach. Over the years, she has
+                            supported individuals from different walks of life, helping them reconnect with themselves
+                            and create meaningful, lasting transformation.
+                        </p>
+                        <p>
+                            Every healing session is thoughtfully tailored to the unique experiences and needs of the
+                            individual. Rather than offering one-size-fits-all solutions, Ritika combines intuitive
+                            insight, energy healing, emotional guidance, and practical support to help clients move
+                            forward with greater clarity, confidence, and inner peace.
+                        </p>
+                        <p>
+                            Today, Healing by Ritika has become a trusted space for people seeking holistic healing,
+                            emotional wellness, and personal growth. Clients from India and around the world have
+                            experienced positive changes in their relationships, careers, emotional well-being, and
+                            overall quality of life through her compassionate guidance.
+                        </p>
+                        <p>
+                            Our mission remains unchanged-to create a safe, supportive, and judgment-free environment
+                            where every individual feels heard, understood, and empowered to begin their own healing
+                            journey. Because true healing isn't about changing who you are-it's about helping you
+                            reconnect with the healthiest, happiest version of yourself.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Organization Values Section -->
+        <section class="section-container bg-surface-base py-16 md:py-24 border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 md:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <h2
+                        class="text-3xl md:text-4xl lg:text-5xl text-[var(--color-brand-primary)] font-heading font-bold mb-6">
+                        Why Choose Healing with Ritika</h2>
+                    <p class="text-text-body text-base md:text-lg leading-relaxed">
+                        Because the heaviness you feel is real. Even if no one else can see it. Even if you've
+                        learned
+                        to hide it well. This is a space where you don't have to pretend, explain, or prove anything.
+                        Where healing happens softly - touching your mind, body, and energy, all at once.
+                    </p>
+                </div>
+
+                <!-- 2x2 Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-12">
+
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-[#FFF9EB] p-8 md:p-10 rounded-[2rem] border border-gray-50 text-center flex flex-col items-center shadow-sm">
+                        <div
+                            class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-[var(--color-brand-primary)] mb-6 shadow-sm">
+                            <i class="fa-solid fa-hand-holding-heart text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading mb-4">Deep,
+                            Compassionate Understanding</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            You are not just heard you are truly understood. Even the emotions you struggle to
+                            express
+                            are held with care and clarity.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-[#FFF9EB] p-8 md:p-10 rounded-[2rem] border border-gray-50 text-center flex flex-col items-center shadow-sm">
+                        <div
+                            class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-[var(--color-brand-primary)] mb-6 shadow-sm">
+                            <i class="fa-solid fa-layer-group text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading mb-4">Healing That Goes
+                            Beyond the Surface</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            We don't just address symptoms. We gently work on the root emotional and energetic layers
+                            that create recurring struggles.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-[#FFF9EB] p-8 md:p-10 rounded-[2rem] border border-gray-50 text-center flex flex-col items-center shadow-sm">
+                        <div
+                            class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-[var(--color-brand-primary)] mb-6 shadow-sm">
+                            <i class="fa-solid fa-globe text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading mb-4">Distant Healing,
+                            Real Impact</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            No matter where you are, healing energy reaches you. Creating calm, balance, and lightness
+                            -
+                            right from your own space.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div
+                        class="bg-[#FFF9EB] p-8 md:p-10 rounded-[2rem] border border-gray-50 text-center flex flex-col items-center shadow-sm">
+                        <div
+                            class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-[var(--color-brand-primary)] mb-6 shadow-sm">
+                            <i class="fa-solid fa-feather text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-bold text-text-heading font-heading mb-4">Safe, Gentle &
+                            Non-Invasive</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            No pressure. No force. Just a soft, supportive process that allows your body and mind to
+                            heal naturally.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- CTA Button -->
+                <div class="text-center">
+                    <a href="contact.html" class="btn-primary inline-flex items-center justify-center gap-2">
+                        Book a Consultation <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Delivering Results Section -->
+        <section class="section-container bg-surface-base py-16 md:py-24 border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 text-center">
+                <!-- Section Header -->
+                <div class="mb-12 md:mb-16">
+                    <span
+                        class="text-sm font-bold uppercase tracking-wider text-[var(--color-brand-primary)] mb-3 block">Proven
+                        success and recognition</span>
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl text-text-heading font-heading font-bold mb-6">
+                        Delivering Results That Matter</h2>
+                </div>
+
+                <!-- 3-Column Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 text-left">
+
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-surface-card p-8 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-100 flex flex-col hover:-translate-y-1 transition-transform duration-300">
+                        <div
+                            class="w-14 h-14 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center text-[var(--color-brand-primary)] mb-6">
+                            <i class="fa-solid fa-arrow-trend-up text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-heading font-heading mb-4">Positive Outcomes</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            One-on-one support for anxiety, depression, trauma, and personal growth. We match each
+                            session to your unique personality and needs.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-surface-card p-8 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-100 flex flex-col hover:-translate-y-1 transition-transform duration-300">
+                        <div
+                            class="w-14 h-14 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center text-[var(--color-brand-primary)] mb-6">
+                            <i class="fa-solid fa-face-smile text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-heading font-heading mb-4">Client Satisfaction</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            High satisfaction rates and glowing testimonials showcase the impact of our personalized,
+                            compassionate care.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-surface-card p-8 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-100 flex flex-col hover:-translate-y-1 transition-transform duration-300">
+                        <div
+                            class="w-14 h-14 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center text-[var(--color-brand-primary)] mb-6">
+                            <i class="fa-solid fa-shield-halved text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-heading font-heading mb-4">Commitment to Safety and
+                            Confidentiality</h3>
+                        <p class="text-text-body text-base leading-relaxed">
+                            We uphold the highest standards of safety and confidentiality, providing a secure
+                            environment where you can explore, understand, and grow with confidence.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="section-container bg-surface-card py-16 md:py-24 border-t border-gray-100">
+            <div class="max-w-4xl mx-auto px-4 md:px-8">
+
+                <div class="text-center mb-10 md:mb-14">
+                    <h2
+                        class="text-3xl md:text-4xl lg:text-5xl text-[var(--color-brand-primary)] font-heading font-bold mb-4">
+                        Send Us A Message</h2>
+                    <p class="text-text-body text-base md:text-lg max-w-2xl mx-auto">
+                        Drop in your enquiry below. No matter what query you have, we are listening and are happy to
+                        help.
+                    </p>
+                </div>
+
+                <form
+                    class="bg-white p-8 md:p-10 rounded-[1.5rem] shadow-[0_4px_20px_-4px_rgba(31,87,71,0.05)] border border-gray-50 flex flex-col gap-6">
+                    <!-- 2-Column Row 1 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col">
+                            <label for="your-name" class="sr-only">Name</label>
+                            <input type="text" id="your-name" name="your-name" placeholder="Name*" required
+                                class="w-full rounded-xl px-5 py-3 md:py-4 bg-surface-base text-text-body placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)]/20 border border-transparent transition-all">
+                        </div>
+                        <div class="flex flex-col">
+                            <label for="your-email" class="sr-only">Email</label>
+                            <input type="email" id="your-email" name="your-email" placeholder="Email*" required
+                                class="w-full rounded-xl px-5 py-3 md:py-4 bg-surface-base text-text-body placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)]/20 border border-transparent transition-all">
+                        </div>
+                    </div>
+
+                    <!-- 2-Column Row 2 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col">
+                            <label for="your-phone" class="sr-only">Phone</label>
+                            <input type="tel" id="your-phone" name="your-phone" placeholder="Phone*" required
+                                class="w-full rounded-xl px-5 py-3 md:py-4 bg-surface-base text-text-body placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)]/20 border border-transparent transition-all">
+                        </div>
+                        <div class="flex flex-col">
+                            <label for="your-subject" class="sr-only">Subject</label>
+                            <input type="text" id="your-subject" name="your-subject" placeholder="Subject*" required
+                                class="w-full rounded-xl px-5 py-3 md:py-4 bg-surface-base text-text-body placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)]/20 border border-transparent transition-all">
+                        </div>
+                    </div>
+
+                    <!-- Full Width Message -->
+                    <div class="flex flex-col">
+                        <label for="your-message" class="sr-only">Message</label>
+                        <textarea id="your-message" name="your-message" rows="5" placeholder="Message*" required
+                            class="w-full rounded-xl px-5 py-4 bg-surface-base text-text-body placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)]/20 border border-transparent transition-all resize-y"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center mt-2">
+                        <button type="submit" class="btn-primary w-full md:w-auto px-10">
+                            Submit
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative overflow-hidden pt-12 md:pt-16 pb-8">
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="assets/images/footer%20bg.mp4" type="video/mp4">
+        </video>
+        <!-- Overlay to maintain text readability and design -->
+        <div class="absolute inset-0 w-full h-full bg-[#CFE7C6]/90 z-0"></div>
+
+        <!-- Newsletter Row -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 mb-16 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <!-- Heading -->
+                <h3 class="text-text-heading text-2xl font-bold whitespace-nowrap">Subscribe to our Newsletter</h3>
+
+                <!-- Input Form -->
+                <form class="flex w-full max-w-md relative items-center">
+                    <input type="email" placeholder="Your Email*" required
+                        class="w-full rounded-full pl-6 pr-14 py-3 focus:outline-none shadow-sm text-text-body bg-white border border-transparent focus:border-[var(--color-brand-primary)]">
+                    <button type="submit"
+                        class="absolute right-1 w-10 h-10 bg-white hover:bg-gray-50 flex items-center justify-center rounded-full text-[var(--color-brand-primary)] transition-colors shadow-sm">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/healingbyritika?igsh=N3hmN3VvNTJ5OXk=" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/18ttCs8uZZ/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://youtube.com/@healingbyritika?si=h9qwGGLhNoskWufW" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://x.com/healingbyritika" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/healingbyritika/" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3-Column Layout -->
+        <div
+            class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 mb-12 relative z-10">
+
+            <!-- Column 1: Logo & Contact Info -->
+            <div class="md:col-span-5">
+                <a href="index.html" class="flex items-center gap-3 mb-6">
+                    <div
+                        class="w-12 h-12 bg-surface-base rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                        <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="font-normal text-2xl text-text-heading">HealingbyRitika</span>
+                </a>
+                <p class="text-text-body mb-6 max-w-sm">
+                    Empowering your journey to holistic well-being through personalized healing practices and spiritual
+                    guidance. <br> Office Timings :"We are open all days of the Week"
+                </p>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">DC Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064, India</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">+91 98314 79979</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">hello@healingbyritika.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div class="md:col-span-4">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Services</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="services/physical-healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Physical Healing</a></li>
+                    <li><a href="services/Emotional & Mental Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Emotional & Mental Healing</a>
+                    </li>
+                    <li><a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Anxiety & Stress Relief</a></li>
+                    <li><a href="services/Prosperity & Business Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Prosperity & Business Healing</a>
+                    </li>
+                    <li><a href="services/Psychic Protection.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Psychic Protection</a></li>
+                    <li><a href="services/Relationship Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Relationship Healing</a></li>
+                    <li><a href="services/Space Clearing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Space Clearing</a></li>
+                    <li><a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Aura & Chakra Balancing</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Useful Links -->
+            <div class="md:col-span-3">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Useful Links</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="about.html" class="text-sm hover:text-brand-primary transition-colors">About Us</a>
+                    </li>
+                    <li><a href="blog.html" class="text-sm hover:text-brand-primary transition-colors">Blog</a></li>
+                    <li><a href="faq.html" class="text-sm hover:text-brand-primary transition-colors">FAQs</a></li>
+
+                    <li><a href="sitemap.html" class="text-sm hover:text-brand-primary transition-colors">Sitemap</a>
+                    </li>
+                    <li><a href="privacy-policy.html" class="text-sm hover:text-brand-primary transition-colors">Privacy
+                            Policy</a></li>
+                    <li><a href="terms.html" class="text-sm hover:text-brand-primary transition-colors">Terms &
+                            Conditions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Disclaimer -->
+        <div class="bg-[#FFF9EA] py-4 px-4 md:px-8 text-center text-sm text-text-body relative z-10">
+            <div class="max-w-7xl mx-auto">
+                Disclaimer - Please note that Healing By Ritika is not a crisis support service, suicide helpline,
+                medical, psychiatric, or psychological establishment. If you are experiencing thoughts of suicide or a
+                mental health crisis, please contact a suicide helpline or emergency services immediately. For medical
+                or psychiatric emergencies, please visit your nearest hospital.
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-100 py-6 relative z-10">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-text-body text-center md:text-left">
+                    &copy; 2026 Healing by Ritika. All rights reserved. | Developed by <a href="http://sudippalodhi.in" target="_blank" class="hover:text-brand-primary transition-colors">Sudip Palodhi</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919831479979" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

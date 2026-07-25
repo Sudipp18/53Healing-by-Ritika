@@ -1,0 +1,573 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - Healing by Ritika</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo ritika.jpeg">
+    <!-- Tailwind via CDN with config loaded -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': 'var(--color-brand-primary)',
+                        'brand-primary-dark': 'var(--color-brand-primary-dark)',
+                        'surface-base': 'var(--color-surface-base)',
+                        'surface-card': 'var(--color-surface-card)',
+                        'text-heading': 'var(--color-text-heading)',
+                        'text-body': 'var(--color-text-body)',
+                        'accent-gold': 'var(--color-accent-gold)',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 10px 40px -10px rgba(31, 87, 71, 0.08)',
+                    },
+                    borderRadius: {
+                        'card': '1.5rem',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-surface-base text-text-body font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="header-sticky">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between relative">
+            <!-- Logo & Site Name -->
+            <a href="index.html" class="flex items-center gap-3 md:gap-4">
+                <div
+                    class="w-14 h-14 md:w-16 md:h-16 bg-surface-card rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                    <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain p-1"
+                        onerror="this.style.display='none'">
+                </div>
+                <span class="font-normal text-xl md:text-2xl text-text-heading">Healing by Ritika</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <!-- Services Dropdown -->
+                <div class="dropdown">
+                    <button class="nav-link flex items-center gap-1 focus:outline-none">
+                        Services <i class="fa-solid fa-chevron-down text-xs ml-1"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="services/physical-healing.html" class="dropdown-item">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html" class="dropdown-item">Emotional & Mental
+                            Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html" class="dropdown-item">Anxiety & Stress
+                            Relief</a>
+                        <a href="services/Prosperity & Business Healing.html" class="dropdown-item">Prosperity &
+                            Business
+                            Healing</a>
+                        <a href="services/Psychic Protection.html" class="dropdown-item">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html" class="dropdown-item">Relationship Healing</a>
+                        <a href="services/Space Clearing.html" class="dropdown-item">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html" class="dropdown-item">Aura & Chakra
+                            Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+
+            <!-- Book A Session Button -->
+            <div class="hidden md:block">
+                <a href="#contact-form-section"
+                    class="btn-secondary !font-normal hover:!bg-[var(--color-brand-primary)] hover:!text-white transition-colors duration-300">
+                    Book A Session <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button id="hamburger-btn" class="md:hidden text-text-heading text-2xl p-2 focus:outline-none"
+                aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars w-6"></i>
+            </button>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <a href="index.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">Home</a>
+                <a href="about.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">About Us</a>
+
+                <div class="py-3 border-b border-gray-100">
+                    <span class="font-medium text-text-heading">Services</span>
+                    <div class="flex flex-col mt-2 pl-4 gap-3 border-l-2 border-brand-primary/20 ml-1">
+                        <a href="services/physical-healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Emotional & Mental Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Anxiety & Stress Relief</a>
+                        <a href="services/Prosperity & Business Healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Prosperity & Business Healing</a>
+                        <a href="services/Psychic Protection.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Relationship Healing</a>
+                        <a href="services/Space Clearing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm text-text-body hover:text-brand-primary">Aura & Chakra Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">Blog</a>
+                <a href="contact.html" class="py-3 border-b border-gray-100 font-medium text-text-heading">Contact
+                    Us</a>
+
+                <div class="pt-5 pb-2">
+                    <a href="#contact-form-section" class="btn-primary w-full text-center justify-center">Book A
+                        Session</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow">
+
+        <!-- Page Banner -->
+        <section class="relative bg-[#FFF9EB] py-16 md:py-24 overflow-hidden">
+            <!-- Wavy bottom SVG -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+                <svg class="relative block w-full h-[40px] md:h-[60px]" data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path
+                        d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,115.35,192.11,98.68,237.45,86.29,279.73,71.21,321.39,56.44Z"
+                        fill="#FFFFFF"></path>
+                </svg>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1
+                    class="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--color-brand-primary)] mb-4 font-heading">
+                    Blogs</h1>
+                <div class="flex items-center justify-center gap-2 text-sm md:text-base font-medium text-text-body">
+                    <a href="index.html" class="hover:text-[var(--color-brand-primary)] transition-colors">Home</a>
+                    <span class="text-gray-400">/</span>
+                    <span class="text-[var(--color-brand-primary)]">Blogs</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="section-container pt-12 pb-8">
+            <div class="max-w-3xl mx-auto px-4 md:px-8">
+                <form role="search" method="get" action="/" class="relative flex items-center w-full shadow-sm rounded-full bg-white border border-gray-200 hover:border-[var(--color-brand-primary)] focus-within:border-[var(--color-brand-primary)] transition-colors">
+                    <input type="search" name="s" placeholder="Search blog..." class="w-full py-3 md:py-4 pl-6 pr-14 rounded-full bg-transparent outline-none text-text-body">
+                    <button type="submit" class="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-[var(--color-brand-primary)] hover:opacity-80 text-white rounded-full flex items-center justify-center transition-colors shadow-sm">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+
+        <!-- Blog Grid Section -->
+        <section class="section-container pb-16 md:pb-24">
+            <div class="max-w-7xl mx-auto px-4 md:px-8">
+                <!-- WORDPRESS LOOP START: replace this static grid with a WP_Query / have_posts() loop. Card structure per post: -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-1.jpg" alt="Chakra Balancing" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 1</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">Understanding Chakra Balancing for Beginners</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Discover how to identify blockages in your seven primary energy centers. Balancing your chakras can lead to better emotional stability, reduced stress, and an overall sense of harmony in your daily life.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Oct 12, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-2.jpg" alt="Overcoming Anxiety" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 2</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">5 Energy Practices to Overcome Daily Anxiety</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">When anxiety strikes, grounding yourself is crucial. We explore five simple yet powerful energy practices you can do anywhere to center your mind and calm your nervous system in minutes.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Sep 28, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-3.jpg" alt="Distance Healing" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 3</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">How Distance Energy Healing Actually Works</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Energy knows no physical boundaries. Learn the mechanics behind distance healing and why it can be just as effectiveâ€-if not moreâ€-than in-person sessions for addressing deep-rooted emotional trauma.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Sep 15, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-4.jpg" alt="Space Clearing" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 4</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">The Importance of Clearing Your Home's Energy</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Your living space absorbs the emotions and events that happen within it. Find out why regular space clearing is essential for maintaining peace and fostering a positive environment for your family.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Aug 30, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-5.jpg" alt="Relationship Healing" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 5</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">Healing Interpersonal Trauma in Relationships</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Past relationship hurts often create invisible energetic cords that affect our current connections. Healing these bonds allows us to move forward with trust and an open heart.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Aug 14, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-6.jpg" alt="Financial Blocks" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 6</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">Clearing Subconscious Blocks to Prosperity</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Are you feeling stuck in your career or business? Often, the root cause isn't strategy, but deeply ingrained subconscious beliefs. Discover how energetic realignment can invite abundance.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Jul 22, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-7.jpg" alt="Meditation" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 7</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">Why Consistent Meditation Amplifies Healing</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Meditation isn't just about relaxation; it's a profound tool for self-healing. We break down the science and spirituality behind regular practice and its compounding effects.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Jul 05, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-8.jpg" alt="Signs of Healing" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 8</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">7 Signs Your Energy Body is Restoring Itself</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Wondering if your recent healing sessions are taking effect? From vivid dreams to sudden emotional releases, here are the most common signs that profound healing is underway.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Jun 18, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="blog-card bg-surface-card rounded-[1.5rem] shadow-card border border-gray-100 flex flex-col overflow-hidden hover:-translate-y-1 transition-transform duration-300 h-full">
+                        <!-- FEATURED IMAGE: maps to the_post_thumbnail() -->
+                        <div class="aspect-video w-full overflow-hidden bg-gray-100 relative">
+                            <img src="assets/images/blog-placeholder-9.jpg" alt="Physical Pain" class="w-full h-full object-cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 600 400\'><rect width=\'600\' height=\'400\' fill=\'%23DCEADA\'/><text x=\'300\' y=\'200\' font-family=\'sans-serif\' font-size=\'20\' text-anchor=\'middle\' fill=\'%23124335\'>Image 9</text></svg>'">
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <!-- POST TITLE: maps to the_title() -->
+                            <h3 class="text-xl font-bold text-text-heading font-heading mb-3 line-clamp-2">The Connection Between Emotional Turmoil and Physical Pain</h3>
+                            <!-- EXCERPT: maps to the_excerpt() -->
+                            <p class="text-text-body text-sm leading-relaxed mb-6 line-clamp-3 flex-grow">Many physical ailments are manifestations of unresolved emotional stress. Understanding the mind-body connection can transform the way you approach chronic pain management.</p>
+                            <div class="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <!-- PERMALINK: maps to get_permalink() -->
+                                <a href="#" class="text-[var(--color-brand-primary)] font-bold text-sm hover:opacity-80 transition-opacity inline-flex items-center gap-1 group">
+                                    Read More <i class="fa-solid fa-arrow-right-long text-xs group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <!-- PUBLISH DATE: maps to get_the_date() -->
+                                <span class="text-xs font-medium text-gray-500 uppercase tracking-wider">Jun 02, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- WORDPRESS LOOP END -->
+
+                <!-- WORDPRESS PAGINATION: replace with the_posts_pagination() or paginate_links() during WP conversion -->
+                <div class="mt-12 md:mt-16 flex justify-center">
+                    <nav class="flex items-center gap-2" aria-label="Pagination">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-500 hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors" aria-label="Previous page">
+                            <i class="fa-solid fa-chevron-left text-xs"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-[var(--color-brand-primary)] text-white font-medium shadow-sm" aria-current="page">1</a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-600 hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors font-medium">2</a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-600 hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors font-medium">3</a>
+                        <span class="px-1 text-gray-400">...</span>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-500 hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors" aria-label="Next page">
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative overflow-hidden pt-12 md:pt-16 pb-8">
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="assets/images/footer%20bg.mp4" type="video/mp4">
+        </video>
+        <!-- Overlay to maintain text readability and design -->
+        <div class="absolute inset-0 w-full h-full bg-[#CFE7C6]/90 z-0"></div>
+
+        <!-- Newsletter Row -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 mb-16 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <!-- Heading -->
+                <h3 class="text-text-heading text-2xl font-bold whitespace-nowrap">Subscribe to our Newsletter</h3>
+
+                <!-- Input Form -->
+                <form class="flex w-full max-w-md relative items-center">
+                    <input type="email" placeholder="Your Email*" required
+                        class="w-full rounded-full pl-6 pr-14 py-3 focus:outline-none shadow-sm text-text-body bg-white border border-transparent focus:border-[var(--color-brand-primary)]">
+                    <button type="submit"
+                        class="absolute right-1 w-10 h-10 bg-white hover:bg-gray-50 flex items-center justify-center rounded-full text-[var(--color-brand-primary)] transition-colors shadow-sm">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/healingbyritika?igsh=N3hmN3VvNTJ5OXk=" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/18ttCs8uZZ/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://youtube.com/@healingbyritika?si=h9qwGGLhNoskWufW" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://x.com/healingbyritika" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/healingbyritika/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3-Column Layout -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 mb-12 relative z-10">
+
+            <!-- Column 1: Logo & Contact Info -->
+            <div class="md:col-span-5">
+                <a href="index.html" class="flex items-center gap-3 mb-6">
+                    <div
+                        class="w-12 h-12 bg-surface-base rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                        <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="font-normal text-2xl text-text-heading">HealingbyRitika</span>
+                </a>
+                <p class="text-text-body mb-6 max-w-sm">
+                    Empowering your journey to holistic well-being through personalized healing practices and spiritual
+                    guidance. <br> Office Timings :"We are open all days of the Week"
+                </p>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">DC Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064, India</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">+91 98314 79979</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">hello@healingbyritika.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div class="md:col-span-4">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Services</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="services/physical-healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Physical Healing</a></li>
+                    <li><a href="services/Emotional & Mental Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Emotional & Mental Healing</a>
+                    </li>
+                    <li><a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Anxiety & Stress Relief</a></li>
+                    <li><a href="services/Prosperity & Business Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Prosperity & Business Healing</a>
+                    </li>
+                    <li><a href="services/Psychic Protection.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Psychic Protection</a></li>
+                    <li><a href="services/Relationship Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Relationship Healing</a></li>
+                    <li><a href="services/Space Clearing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Space Clearing</a></li>
+                    <li><a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Aura & Chakra Balancing</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Useful Links -->
+            <div class="md:col-span-3">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Useful Links</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="about.html" class="text-sm hover:text-brand-primary transition-colors">About Us</a>
+                    </li>
+                    <li><a href="blog.html" class="text-sm hover:text-brand-primary transition-colors">Blog</a></li>
+                    <li><a href="faq.html" class="text-sm hover:text-brand-primary transition-colors">FAQs</a></li>
+
+                    <li><a href="sitemap.html" class="text-sm hover:text-brand-primary transition-colors">Sitemap</a>
+                    </li>
+                    <li><a href="privacy-policy.html" class="text-sm hover:text-brand-primary transition-colors">Privacy
+                            Policy</a></li>
+                    <li><a href="terms.html" class="text-sm hover:text-brand-primary transition-colors">Terms &
+                            Conditions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+                <!-- Disclaimer -->
+        <div class="bg-[#FFF9EA] py-4 px-4 md:px-8 text-center text-sm text-text-body relative z-10">
+            <div class="max-w-7xl mx-auto">
+                Disclaimer - Please note that Healing By Ritika is not a crisis support service, suicide helpline, medical, psychiatric, or psychological establishment. If you are experiencing thoughts of suicide or a mental health crisis, please contact a suicide helpline or emergency services immediately. For medical or psychiatric emergencies, please visit your nearest hospital.
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-100 py-6 relative z-10">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-text-body text-center md:text-left">
+                    &copy; 2026 Healing by Ritika. All rights reserved. | Developed by <a href="http://sudippalodhi.in" target="_blank" class="hover:text-brand-primary transition-colors">Sudip Palodhi</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919831479979" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
+
+
+
+

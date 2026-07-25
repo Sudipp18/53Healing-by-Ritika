@@ -1,0 +1,974 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Healing by Ritika</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo ritika.jpeg">
+    <!-- Tailwind via CDN with config loaded -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': 'var(--color-brand-primary)',
+                        'brand-primary-dark': 'var(--color-brand-primary-dark)',
+                        'surface-base': 'var(--color-surface-base)',
+                        'surface-card': 'var(--color-surface-card)',
+                        'text-heading': 'var(--color-text-heading)',
+                        'text-body': 'var(--color-text-body)',
+                        'accent-gold': 'var(--color-accent-gold)',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 10px 40px -10px rgba(31, 87, 71, 0.08)',
+                    },
+                    borderRadius: {
+                        'card': '1.5rem',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 150px;
+        }
+    </style>
+</head>
+
+<body class="bg-surface-base text-text-body font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="header-sticky">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between relative">
+            <!-- Logo & Site Name -->
+            <a href="index.html" class="flex items-center gap-3 md:gap-4">
+                <div
+                    class="w-14 h-14 md:w-16 md:h-16 bg-surface-card rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                    <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain p-1"
+                        onerror="this.style.display='none'">
+                </div>
+                <span class="font-normal text-xl md:text-2xl text-text-heading">Healing by Ritika</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <!-- Services Dropdown -->
+                <div class="dropdown">
+                    <button class="nav-link flex items-center gap-1 focus:outline-none">
+                        Services <i class="fa-solid fa-chevron-down text-xs ml-1"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="services/physical-healing.html" class="dropdown-item">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html" class="dropdown-item">Emotional & Mental
+                            Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html" class="dropdown-item">Anxiety & Stress
+                            Relief</a>
+                        <a href="services/Prosperity & Business Healing.html" class="dropdown-item">Prosperity &
+                            Business Healing</a>
+                        <a href="services/Psychic Protection.html" class="dropdown-item">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html" class="dropdown-item">Relationship Healing</a>
+                        <a href="services/Space Clearing.html" class="dropdown-item">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html" class="dropdown-item">Aura & Chakra
+                            Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+
+            <!-- Book A Session Button -->
+            <div class="hidden md:block">
+                <a href="#contact-form-section"
+                    class="btn-secondary !font-normal hover:!bg-[var(--color-brand-primary)] hover:!text-white transition-colors duration-300">
+                    Book A Session <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="hamburger-btn" class="md:hidden text-2xl text-text-heading focus:outline-none z-50">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-white z-40 transform translate-x-full transition-transform duration-300 pt-24 px-6 overflow-y-auto hidden md:hidden flex-col gap-6 text-lg">
+            <a href="index.html" class="text-text-heading font-medium">Home</a>
+            <a href="about.html" class="text-text-heading font-medium">About Us</a>
+
+            <div class="border-t border-gray-100 pt-4">
+                <span class="text-text-heading font-medium mb-4 block">Services</span>
+                <div class="flex flex-col gap-3 pl-4 text-base">
+                    <a href="services/physical-healing.html" class="text-text-body">Physical Healing</a>
+                    <a href="services/Emotional & Mental Healing.html" class="text-text-body">Emotional & Mental
+                        Healing</a>
+                    <a href="services/Anxiety & Stress Relief.html" class="text-text-body">Anxiety & Stress Relief</a>
+                    <a href="services/Prosperity & Business Healing.html" class="text-text-body">Prosperity & Business
+                        Healing</a>
+                    <a href="services/Psychic Protection.html" class="text-text-body">Psychic Protection</a>
+                    <a href="services/Relationship Healing.html" class="text-text-body">Relationship Healing</a>
+                    <a href="services/Space Clearing.html" class="text-text-body">Space Clearing</a>
+                    <a href="services/Aura & Chakra Balancing.html" class="text-text-body">Aura & Chakra Balancing</a>
+                </div>
+            </div>
+
+            <a href="blog.html" class="text-text-heading font-medium border-t border-gray-100 pt-4">Blog</a>
+            <a href="contact.html" class="text-text-heading font-medium border-t border-gray-100 pt-4">Contact Us</a>
+
+            <a href="#contact-form-section" class="btn-primary text-center mt-4">Book A Session</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Page Banner -->
+        <section class="relative bg-[#FFF9EB] py-16 md:py-24 overflow-hidden">
+            <!-- Wavy bottom SVG -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+                <svg class="relative block w-full h-[40px] md:h-[60px]" data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path
+                        d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,115.35,192.11,98.68,237.45,86.29,279.73,71.21,321.39,56.44Z"
+                        fill="#FFFFFF"></path>
+                </svg>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1
+                    class="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--color-brand-primary)] mb-4 font-heading">
+                    FAQs
+                </h1>
+                <div class="flex items-center justify-center gap-2 text-text-body font-medium">
+                    <a href="index.html" class="hover:text-brand-primary transition-colors">Home</a>
+                    <i class="fa-solid fa-chevron-right text-xs"></i>
+                    <span class="text-brand-primary">FAQs</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Content Area -->
+        <section class="py-8 md:py-12 bg-white">
+            <div class="max-w-7xl mx-auto px-4 md:px-8">
+
+                <!-- Category Tabs (Pills) -->
+                <div
+                    class="faq-tabs-container flex gap-3 pb-4 mb-8 sticky top-[72px] z-30 bg-white/95 backdrop-blur-sm pt-4">
+                    <a href="#about-healing-by-ritika" class="faq-tab active">About Healing by Ritika</a>
+                    <a href="#booking-appointments" class="faq-tab">Booking & Appointments</a>
+                    <a href="#healing-sessions" class="faq-tab">Healing Sessions</a>
+                    <a href="#payment" class="faq-tab">Payment</a>
+                    <a href="#cancellation-refund" class="faq-tab">Cancellation & Refund</a>
+                </div>
+
+                <!-- FAQ Sections -->
+                <div class="flex flex-col gap-12">
+
+                    <!-- Section: About Healing by Ritika -->
+                    <div id="about-healing-by-ritika" class="faq-section">
+                        <h2
+                            class="text-2xl md:text-3xl font-bold text-text-heading mb-6 font-heading border-b border-gray-100 pb-3">
+                            About Healing by Ritika</h2>
+                        <div class="flex flex-col gap-4">
+                            <!-- Q1 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What is Healing by
+                                        Ritika?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Healing by Ritika is a holistic wellness space dedicated
+                                        to helping individuals achieve emotional balance, mental clarity, inner peace,
+                                        and personal growth through compassionate healing sessions and mindfulness-based
+                                        practices.</p>
+                                </div>
+                            </div>
+                            <!-- Q2 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Who is Ritika?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Ritika is a holistic healing practitioner who supports
+                                        individuals in their journey toward emotional well-being, self-awareness, stress
+                                        relief, and inner transformation through personalized healing approaches.</p>
+                                </div>
+                            </div>
+                            <!-- Q3 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What services do you
+                                        offer?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body mb-2">We offer a range of holistic healing services
+                                        including:</p>
+                                    <ul class="list-disc pl-5 text-text-body flex flex-col gap-1">
+                                        <li>Energy Healing</li>
+                                        <li>Inner Child Healing</li>
+                                        <li>Emotional Healing</li>
+                                        <li>Chakra Balancing</li>
+                                        <li>Guided Meditation</li>
+                                        <li>Stress & Anxiety Support</li>
+                                        <li>Personalized Healing Sessions</li>
+                                        <li>Workshops and Group Healing Sessions</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- Q4 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What exactly is Distant Energy
+                                        Healing?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Distant Energy Healing is a gentle, no-touch therapy that
+                                        works on your energy body—the invisible blueprint that holds your stress,
+                                        emotions, and physical vitality. By clearing blockages and restoring balance to
+                                        this energetic field, we support your body's own innate ability to heal itself.
+                                        It is a completely safe, non-invasive process that promotes peace, clarity, and
+                                        well-being.</p>
+                                </div>
+                            </div>
+                            <!-- Q5 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What kind of problems can this
+                                        help with?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body mb-2">Our clients come to us for support in four main areas
+                                        of life:</p>
+                                    <ul class="list-disc pl-5 text-text-body flex flex-col gap-1">
+                                        <li><strong>Physical Well-being</strong> — To find relief from chronic
+                                            discomfort, fatigue, burnout, and to support the body's recovery.</li>
+                                        <li><strong>Emotional & Mental Calm</strong> — To manage stress, anxiety,
+                                            overthinking, and feelings of being emotionally "stuck."</li>
+                                        <li><strong>Relationship Harmony</strong> — To clear the negative energy of
+                                            conflict and restore peace in relationships with partners, family, or
+                                            colleagues.</li>
+                                        <li><strong>Financial & Career Flow</strong> — To release the unseen energetic
+                                            blocks that can lead to professional stagnation and financial stress.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- Q6 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Is this a replacement for my
+                                        doctor or medical treatment?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Absolutely not. This is a critical point. Distant Pranic
+                                        Healing is a complementary therapy, not an alternative to medicine. It works
+                                        beautifully and safely hand-in-hand with your conventional medical care. While
+                                        your doctor treats the physical body, we address the energetic component of your
+                                        well-being, which can help support and accelerate your natural healing process.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Q7 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What will I feel during a
+                                        session? What do I need to do?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Your only job is to find a quiet place to sit or lie down
+                                        and relax for the duration of the session. There is nothing you need to "do."
+                                        Experiences vary greatly: some people feel a profound sense of peace and
+                                        relaxation, some feel a gentle warmth or tingling, and some feel nothing at all.
+                                        All experiences are normal and valid. The healing is working on your energy body
+                                        regardless of the physical sensations you perceive.</p>
+                                </div>
+                            </div>
+                            <!-- Q8 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">How many sessions will I need
+                                        to see results?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">This is highly individual and depends on the depth and
+                                        duration of the challenge you are facing. Some people experience a significant
+                                        shift after just one session. Deeper-rooted or chronic issues often require a
+                                        series of sessions to peel back the layers and create lasting change. We will
+                                        discuss a personalized recommendation during your initial consultation.</p>
+                                </div>
+                            </div>
+                            <!-- Q9 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Is this process safe? Are
+                                        there any side effects?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes, it is completely safe, gentle, and non-invasive.
+                                        There are no negative side effects. The energy we work with is pure, life-force
+                                        energy. It is a supportive process that can be used by anyone of any age, from
+                                        children to the elderly, and is even beneficial for pets and plants.</p>
+                                </div>
+                            </div>
+                            <!-- Q10 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">How do I get started?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Taking the first step is simple. Just navigate to our <a
+                                            href="contact.html"
+                                            class="text-brand-primary font-semibold hover:underline">Book a
+                                            Consultation</a> page. There you will find a simple form to fill out, and we
+                                        will get back to you shortly to schedule your confidential, one-on-one session.
+                                        We look forward to guiding you on your journey.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section: Booking & Appointments -->
+                    <div id="booking-appointments" class="faq-section">
+                        <h2
+                            class="text-2xl md:text-3xl font-bold text-text-heading mb-6 font-heading border-b border-gray-100 pb-3">
+                            Booking & Appointments</h2>
+                        <div class="flex flex-col gap-4">
+                            <!-- Q1 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">How do I book a
+                                        session?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">You can book a session directly through our website by
+                                        clicking the "Book a Session" button or by contacting us via phone, email, or
+                                        WhatsApp.</p>
+                                </div>
+                            </div>
+                            <!-- Q2 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Do I need to book in
+                                        advance?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes. All sessions are by prior appointment to ensure
+                                        dedicated time and personalized attention.</p>
+                                </div>
+                            </div>
+                            <!-- Q3 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Can I reschedule my
+                                        appointment?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes. You may reschedule your appointment by informing us
+                                        at least 24 hours before your scheduled session.</p>
+                                </div>
+                            </div>
+                            <!-- Q4 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">How long does each session
+                                        last?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Most individual sessions last between 45 to 60 minutes,
+                                        depending on the type of healing and your individual needs.</p>
+                                </div>
+                            </div>
+                            <!-- Q5 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">How soon can I get an
+                                        appointment?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Appointment availability depends on the schedule, but we
+                                        strive to accommodate clients as early as possible.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section: Healing Sessions -->
+                    <div id="healing-sessions" class="faq-section">
+                        <h2
+                            class="text-2xl md:text-3xl font-bold text-text-heading mb-6 font-heading border-b border-gray-100 pb-3">
+                            Healing Sessions</h2>
+                        <div class="flex flex-col gap-4">
+                            <!-- Q1 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What happens during a healing
+                                        session?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Each session begins with understanding your concerns,
+                                        followed by a personalized healing process designed to promote emotional
+                                        release, relaxation, clarity, and inner balance.</p>
+                                </div>
+                            </div>
+                            <!-- Q2 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Is healing a replacement for
+                                        medical treatment?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">No. Healing sessions are complementary wellness practices
+                                        and should not replace medical advice, diagnosis, or treatment from qualified
+                                        healthcare professionals.</p>
+                                </div>
+                            </div>
+                            <!-- Q3 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Will one session be
+                                        enough?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Every individual is unique. Some people notice positive
+                                        changes after one session, while others may benefit from multiple sessions for
+                                        deeper transformation.</p>
+                                </div>
+                            </div>
+                            <!-- Q4 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Can healing help with stress
+                                        and anxiety?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Many clients seek healing for stress, anxiety, emotional
+                                        overwhelm, burnout, and relationship challenges. While results vary, healing
+                                        aims to support emotional well-being and resilience.</p>
+                                </div>
+                            </div>
+                            <!-- Q5 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Do you offer healing for
+                                        children?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes, depending on the child's age and concern. A parent or
+                                        guardian may be required to participate in the process.</p>
+                                </div>
+                            </div>
+                            <!-- Q6 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Can I ask questions during the
+                                        session?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Absolutely. We encourage open communication so you feel
+                                        comfortable throughout the experience.</p>
+                                </div>
+                            </div>
+                            <!-- Q7 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Is everything discussed during
+                                        the session confidential?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes. Your privacy is respected, and all personal
+                                        information shared during sessions remains confidential unless disclosure is
+                                        required by law.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section: Payment -->
+                    <div id="payment" class="faq-section">
+                        <h2
+                            class="text-2xl md:text-3xl font-bold text-text-heading mb-6 font-heading border-b border-gray-100 pb-3">
+                            Payment</h2>
+                        <div class="flex flex-col gap-4">
+                            <!-- Q1 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What payment methods do you
+                                        accept?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">We accept UPI, bank transfer, debit cards, credit cards,
+                                        and other secure online payment methods.</p>
+                                </div>
+                            </div>
+                            <!-- Q2 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">When should I make the
+                                        payment?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Payment is generally required before or at the time of
+                                        confirming your appointment.</p>
+                                </div>
+                            </div>
+                            <!-- Q3 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Will I receive an
+                                        invoice?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes. A payment confirmation or invoice can be provided
+                                        upon request.</p>
+                                </div>
+                            </div>
+                            <!-- Q4 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Do you offer packages?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Yes. Depending on your healing journey, we may offer
+                                        multi-session packages designed for ongoing support.</p>
+                                </div>
+                            </div>
+                            <!-- Q5 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Are there any discounts
+                                        available?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Occasionally we offer promotional packages or workshop
+                                        discounts. Please contact us for current offers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section: Cancellation & Refund -->
+                    <div id="cancellation-refund" class="faq-section">
+                        <h2
+                            class="text-2xl md:text-3xl font-bold text-text-heading mb-6 font-heading border-b border-gray-100 pb-3">
+                            Cancellation & Refund</h2>
+                        <div class="flex flex-col gap-4">
+                            <!-- Q1 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What is your cancellation
+                                        policy?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Appointments cancelled at least 24 hours in advance can
+                                        usually be rescheduled without additional charges.</p>
+                                </div>
+                            </div>
+                            <!-- Q2 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What happens if I miss my
+                                        appointment?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Missed appointments without prior notice may not be
+                                        eligible for rescheduling or refund.</p>
+                                </div>
+                            </div>
+                            <!-- Q3 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">Can I get a refund after
+                                        booking?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">Refund eligibility depends on the circumstances and the
+                                        type of service booked. Please refer to our refund policy or contact us for
+                                        assistance.</p>
+                                </div>
+                            </div>
+                            <!-- Q4 -->
+                            <div
+                                class="accordion-item bg-surface-card rounded-2xl border border-gray-100 overflow-hidden">
+                                <button
+                                    class="accordion-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none"
+                                    aria-expanded="false">
+                                    <span class="font-semibold text-text-heading text-lg">What if Healing by Ritika
+                                        needs to reschedule?</span>
+                                    <i
+                                        class="fa-solid fa-chevron-down text-brand-primary transition-transform duration-300"></i>
+                                </button>
+                                <div
+                                    class="accordion-content px-5 md:px-6 max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                                    <p class="text-text-body">In the rare event that we need to reschedule, you will be
+                                        offered another convenient appointment or an appropriate refund where
+                                        applicable.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative bg-surface-base pt-20 overflow-hidden mt-12">
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="assets/images/footer%20bg.mp4" type="video/mp4">
+        </video>
+        <!-- Overlay to maintain text readability and design -->
+        <div class="absolute inset-0 w-full h-full bg-[#CFE7C6]/90 z-0"></div>
+
+        <!-- Newsletter Row -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 mb-16 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <!-- Heading -->
+                <h3 class="text-text-heading text-2xl font-bold whitespace-nowrap">Subscribe to our Newsletter</h3>
+
+                <!-- Input Form -->
+                <form class="flex w-full max-w-md relative items-center">
+                    <input type="email" placeholder="Your Email*" required
+                        class="w-full rounded-full pl-6 pr-14 py-3 focus:outline-none shadow-sm text-text-body bg-white border border-transparent focus:border-[var(--color-brand-primary)]">
+                    <button type="submit"
+                        class="absolute right-1 w-10 h-10 bg-white hover:bg-gray-50 flex items-center justify-center rounded-full text-[var(--color-brand-primary)] transition-colors shadow-sm">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/healingbyritika?igsh=N3hmN3VvNTJ5OXk=" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/18ttCs8uZZ/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://youtube.com/@healingbyritika?si=h9qwGGLhNoskWufW" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://x.com/healingbyritika" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/healingbyritika/" target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3-Column Layout -->
+        <div
+            class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 mb-12 relative z-10">
+
+            <!-- Column 1: Logo & Contact Info -->
+            <div class="md:col-span-5">
+                <a href="index.html" class="flex items-center gap-3 mb-6">
+                    <div
+                        class="w-12 h-12 bg-surface-base rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                        <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="font-normal text-2xl text-text-heading">HealingbyRitika</span>
+                </a>
+                <p class="text-text-body mb-6 max-w-sm">
+                    Empowering your journey to holistic well-being through personalized healing practices and spiritual
+                    guidance. <br> Office Timings :"We are open all days of the Week"
+                </p>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">DC Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064, India</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">+91 98314 79979</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">hello@healingbyritika.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div class="md:col-span-4">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Services</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="services/physical-healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Physical Healing</a></li>
+                    <li><a href="services/Emotional & Mental Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Emotional & Mental Healing</a>
+                    </li>
+                    <li><a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Anxiety & Stress Relief</a></li>
+                    <li><a href="services/Prosperity & Business Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Prosperity & Business Healing</a>
+                    </li>
+                    <li><a href="services/Psychic Protection.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Psychic Protection</a></li>
+                    <li><a href="services/Relationship Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Relationship Healing</a></li>
+                    <li><a href="services/Space Clearing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Space Clearing</a></li>
+                    <li><a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Aura & Chakra Balancing</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Useful Links -->
+            <div class="md:col-span-3">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Useful Links</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="about.html" class="text-sm hover:text-brand-primary transition-colors">About Us</a>
+                    </li>
+                    <li><a href="blog.html" class="text-sm hover:text-brand-primary transition-colors">Blog</a></li>
+                    <li><a href="faq.html" class="text-sm hover:text-brand-primary transition-colors">FAQs</a></li>
+
+                    <li><a href="sitemap.html" class="text-sm hover:text-brand-primary transition-colors">Sitemap</a>
+                    </li>
+                    <li><a href="privacy-policy.html" class="text-sm hover:text-brand-primary transition-colors">Privacy
+                            Policy</a></li>
+                    <li><a href="terms.html" class="text-sm hover:text-brand-primary transition-colors">Terms &
+                            Conditions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Disclaimer -->
+        <div class="bg-[#FFF9EA] py-4 px-4 md:px-8 text-center text-sm text-text-body relative z-10">
+            <div class="max-w-7xl mx-auto">
+                Disclaimer - Please note that Healing By Ritika is not a crisis support service, suicide helpline,
+                medical, psychiatric, or psychological establishment. If you are experiencing thoughts of suicide or a
+                mental health crisis, please contact a suicide helpline or emergency services immediately. For medical
+                or psychiatric emergencies, please visit your nearest hospital.
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-100 py-6 relative z-10">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-text-body text-center md:text-left">
+                    &copy; 2026 Healing by Ritika. All rights reserved. | Developed by <a href="http://sudippalodhi.in" target="_blank" class="hover:text-brand-primary transition-colors">Sudip Palodhi</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919831479979" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

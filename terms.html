@@ -1,0 +1,509 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Healing by Ritika</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo ritika.jpeg">
+    <!-- Tailwind via CDN with config loaded -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': 'var(--color-brand-primary)',
+                        'brand-primary-dark': 'var(--color-brand-primary-dark)',
+                        'surface-base': 'var(--color-surface-base)',
+                        'surface-card': 'var(--color-surface-card)',
+                        'text-heading': 'var(--color-text-heading)',
+                        'text-body': 'var(--color-text-body)',
+                        'accent-gold': 'var(--color-accent-gold)',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 10px 40px -10px rgba(31, 87, 71, 0.08)',
+                    },
+                    borderRadius: {
+                        'card': '1.5rem',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-surface-base text-text-body font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="header-sticky">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between relative">
+            <!-- Logo & Site Name -->
+            <a href="index.html" class="flex items-center gap-3 md:gap-4">
+                <div
+                    class="w-14 h-14 md:w-16 md:h-16 bg-surface-card rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                    <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain p-1"
+                        onerror="this.style.display='none'">
+                </div>
+                <span class="font-normal text-xl md:text-2xl text-text-heading">Healing by Ritika</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <!-- Services Dropdown -->
+                <div class="dropdown">
+                    <button class="nav-link flex items-center gap-1 focus:outline-none">
+                        Services <i class="fa-solid fa-chevron-down text-xs ml-1"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="services/physical-healing.html" class="dropdown-item">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html" class="dropdown-item">Emotional & Mental
+                            Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html" class="dropdown-item">Anxiety & Stress
+                            Relief</a>
+                        <a href="services/Prosperity & Business Healing.html" class="dropdown-item">Prosperity &
+                            Business
+                            Healing</a>
+                        <a href="services/Psychic Protection.html" class="dropdown-item">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html" class="dropdown-item">Relationship Healing</a>
+                        <a href="services/Space Clearing.html" class="dropdown-item">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html" class="dropdown-item">Aura & Chakra
+                            Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+
+            <!-- Book A Session Button -->
+            <div class="hidden md:block">
+                <a href="#contact-form-section"
+                    class="btn-secondary !font-normal hover:!bg-[var(--color-brand-primary)] hover:!text-white transition-colors duration-300">
+                    Book A Session <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="hamburger-btn" class="md:hidden text-2xl text-text-heading focus:outline-none z-50">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-white z-40 transform translate-x-full transition-transform duration-300 pt-24 px-6 overflow-y-auto hidden md:hidden flex-col gap-6 text-lg">
+            <a href="index.html" class="text-text-heading font-medium">Home</a>
+            <a href="about.html" class="text-text-heading font-medium">About Us</a>
+            
+            <div class="border-t border-gray-100 pt-4">
+                <span class="text-text-heading font-medium mb-4 block">Services</span>
+                <div class="flex flex-col gap-3 pl-4 text-base">
+                    <a href="services/physical-healing.html" class="text-text-body">Physical Healing</a>
+                    <a href="services/Emotional & Mental Healing.html" class="text-text-body">Emotional & Mental Healing</a>
+                    <a href="services/Anxiety & Stress Relief.html" class="text-text-body">Anxiety & Stress Relief</a>
+                    <a href="services/Prosperity & Business Healing.html" class="text-text-body">Prosperity & Business Healing</a>
+                    <a href="services/Psychic Protection.html" class="text-text-body">Psychic Protection</a>
+                    <a href="services/Relationship Healing.html" class="text-text-body">Relationship Healing</a>
+                    <a href="services/Space Clearing.html" class="text-text-body">Space Clearing</a>
+                    <a href="services/Aura & Chakra Balancing.html" class="text-text-body">Aura & Chakra Balancing</a>
+                </div>
+            </div>
+
+            <a href="blog.html" class="text-text-heading font-medium border-t border-gray-100 pt-4">Blog</a>
+            <a href="contact.html" class="text-text-heading font-medium border-t border-gray-100 pt-4">Contact Us</a>
+            
+            <a href="#contact-form-section" class="btn-primary text-center mt-4">Book A Session</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Page Banner -->
+        <section class="relative bg-[#FFF9EB] py-16 md:py-24 overflow-hidden">
+            <!-- Wavy bottom SVG -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+                <svg class="relative block w-full h-[40px] md:h-[60px]" data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path
+                        d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,115.35,192.11,98.68,237.45,86.29,279.73,71.21,321.39,56.44Z"
+                        fill="#FFFFFF"></path>
+                </svg>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1
+                    class="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--color-brand-primary)] mb-4 font-heading">
+                    Terms & Conditions</h1>
+                <div class="flex items-center justify-center gap-2 text-sm md:text-base font-medium text-text-body">
+                    <a href="index.html" class="hover:text-[var(--color-brand-primary)] transition-colors">Home</a>
+                    <span class="text-gray-400">/</span>
+                    <span class="text-[var(--color-brand-primary)]">Terms & Conditions</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Section -->
+        <section class="section-container pt-12 md:pt-16 pb-16 md:pb-24 min-h-[50vh]">
+            <div class="max-w-[800px] mx-auto px-4 md:px-8 prose-container">
+                <div class="content-wrapper">
+                    <p class="mb-6 text-sm text-gray-500">
+                        <strong>Effective Date:</strong> 01.01.2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> 22.07.2026
+                    </p>
+
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Please read these Terms & Conditions ("Terms") carefully before booking or using any service offered by Healing by Ritika ("we," "us," "our," or the "Practitioner"), owned and operated by Ritika Chandak. By booking a session, making a payment, browsing this website, or otherwise engaging with our services, you ("Client," "you," or "your") agree to be legally bound by these Terms. If you do not agree with any part of these Terms, please do not use our services or this website.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">1. About Healing by Ritika</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Healing by Ritika is a personal energy healing practice founded by Ritika Chandak, offering Distance Pranic Healing and other holistic energy healing modalities, including but not limited to Aura Healing, Chakra Healing, Relationship Healing, Business Energy Healing, Financial Block Removal, Inner Child Healing, Cord Cutting, Psychic Attack Protection, Energy Reading, Manifestation Coaching, Spiritual Growth, and Personal Transformation sessions (collectively, the "Services"). All Services are delivered remotely, online, through video calls, phone calls, written reports, or distance/absentee healing methods, without any requirement for physical presence.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">2. Nature of Services - Important Medical Disclaimer</h2>
+                    <p class="text-text-body leading-relaxed mb-4">
+                        Energy healing is a complementary and holistic wellness practice. It is not a substitute for, and should never be used in place of, professional medical, psychiatric, psychological, legal, financial, or other licensed professional advice, diagnosis, or treatment.
+                    </p>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Ritika Chandak is an energy healing practitioner and is not a licensed medical doctor, psychiatrist, psychologist, therapist, or financial advisor, unless separately and explicitly stated in writing.</li>
+                        <li>Our Services do not diagnose, treat, cure, or prevent any disease, medical condition, or mental health disorder.</li>
+                        <li>Energy healing sessions are intended to support relaxation, emotional balance, self-awareness, and general wellbeing as a complement to - not a replacement for - conventional medical or psychological care.</li>
+                        <li>You should never discontinue, delay, or alter any prescribed medical treatment, medication, or therapy on the basis of information or sessions received from Healing by Ritika, without first consulting your qualified healthcare provider.</li>
+                        <li>If you are experiencing a medical emergency, mental health crisis, or suicidal thoughts, please contact emergency services or a licensed medical professional in your country immediately. Healing by Ritika is not equipped to handle emergencies.</li>
+                        <li>Results, experiences, and outcomes from energy healing vary from person to person. We do not guarantee any specific result, cure, or outcome from any session, package, or program.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">3. Practitioner-Client Relationship</h2>
+                    <p class="text-text-body leading-relaxed mb-4">By booking a session, you acknowledge and agree that:</p>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>The relationship between you and Ritika Chandak is that of a wellness practitioner and a voluntary client seeking complementary holistic support, and not a doctor-patient, therapist-patient, or fiduciary relationship.</li>
+                        <li>You are engaging our Services voluntarily, of your own free will, and take full personal responsibility for your decision to participate in any session, program, or healing package.</li>
+                        <li>All information, insights, or guidance shared during a session is offered in good faith based on the Practitioner's training and experience, and should be used at your own discretion and judgment.</li>
+                        <li>Sessions are not a substitute for professional counselling, and any personal, business, financial, or relationship decisions you make remain solely your own responsibility.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">4. Eligibility to Use Our Services</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>You must be at least 18 years of age to book a session independently. Clients under 18 may only receive services with the informed consent and direct involvement of a parent or legal guardian.</li>
+                        <li>By booking, you confirm that the information you provide (name, contact details, health background, and intention for the session) is true, accurate, and complete to the best of your knowledge.</li>
+                        <li>Our Services are available to clients worldwide; however, you are responsible for ensuring that receiving distance energy healing services is lawful in your country or state of residence.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">5. Booking Policy</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Sessions may be booked through our website, official booking link, email, WhatsApp, or other communication channels designated by Healing by Ritika.</li>
+                        <li>A booking is confirmed only after the applicable session fee has been received in full, unless a specific written arrangement states otherwise.</li>
+                        <li>It is your responsibility to provide accurate date, time zone, and contact details at the time of booking. Healing by Ritika is not responsible for missed sessions due to incorrect time zone information provided by the Client.</li>
+                        <li>For distance/absentee healing sessions that do not require your real-time presence, session confirmation and any relevant notes or recordings (if applicable) will be shared through the agreed communication channel.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">6. Payment Terms</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>All fees for sessions, packages, or programs must be paid in advance, in the currency and through the payment method specified at the time of booking, unless otherwise agreed in writing.</li>
+                        <li>Prices for Services are as listed on our website or as communicated directly, and are subject to change without prior notice. The price applicable at the time of your confirmed booking will be honoured.</li>
+                        <li>Payments may be processed through third-party payment gateways (such as Razorpay, PayPal, Stripe, or similar providers). Healing by Ritika does not store your full payment card details; these are handled securely by the respective payment processor.</li>
+                        <li>You are responsible for any bank charges, currency conversion fees, or transaction charges levied by your bank or payment provider.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">7. Rescheduling Policy</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>If you need to reschedule a confirmed session, please notify us at least 24 hours in advance of the scheduled session time.</li>
+                        <li>Requests made with less than 24 hours' notice may be accommodated at the Practitioner's discretion, subject to availability, and may not always be possible.</li>
+                        <li>Healing by Ritika reserves the right to reschedule a session in the rare event of unforeseen circumstances (illness, technical issues, emergencies), and will make reasonable efforts to offer an alternative time at the earliest convenience.</li>
+                        <li>No-shows without prior notice will be treated as a completed/utilised session under this policy, and no refund or free rescheduling will apply.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">8. Cancellation & Refund Policy</h2>
+                    <p class="text-text-body leading-relaxed mb-4">Because energy healing sessions involve dedicated preparation, personal time, and energetic work by the Practitioner, the following cancellation and refund terms apply:</p>
+                    <ul class="list-disc pl-5 mb-4 space-y-2 text-text-body leading-relaxed">
+                        <li>Cancellations made at least 48 hours before the scheduled session are eligible for either a full credit toward a future session or a refund, at the Client's choice, unless the session was purchased at a special non-refundable rate.</li>
+                        <li>Cancellations made within 48 hours of the scheduled session are not eligible for a refund but may be offered a one-time rescheduling option at the Practitioner's discretion.</li>
+                        <li>Once a session has been conducted (including distance/absentee healing sessions performed on your behalf), it is considered fully rendered and is non-refundable, as the healing work and practitioner's time have already been delivered.</li>
+                        <li>Multi-session packages and programs are non-transferable to another person and non-refundable once the first session of the package has been delivered, except where required by applicable consumer protection law.</li>
+                        <li>Refunds, where applicable, will be processed within 7-14 business days to the original payment method.</li>
+                    </ul>
+                    <p class="text-text-body leading-relaxed mb-6 italic">Note: Because outcomes of energy healing cannot be guaranteed, refunds are not offered on the basis of dissatisfaction with subjective results, but only in accordance with the cancellation terms above or as required by law.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">9. Client Responsibilities</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Provide accurate personal information, including relevant health, emotional, or situational background necessary for the session.</li>
+                        <li>Join sessions (where real-time presence is required) from a quiet, private, and comfortable space, on time, with a stable internet connection.</li>
+                        <li>Continue any prescribed medical or psychological treatment and consult qualified professionals for medical, legal, financial, or psychological concerns.</li>
+                        <li>Take full personal responsibility for decisions and actions taken based on insights received during a session.</li>
+                        <li>Treat the Practitioner with courtesy and respect during all interactions.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">10. Practitioner Responsibilities</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Ritika Chandak agrees to deliver sessions with professionalism, sincerity, and in accordance with her training in Pranic Healing and related energy healing modalities.</li>
+                        <li>To maintain client confidentiality as described in Section 11 below.</li>
+                        <li>To communicate honestly about the nature, scope, and limitations of energy healing as a complementary practice.</li>
+                        <li>To make reasonable efforts to accommodate scheduling needs and respond to client queries in a timely manner.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">11. Confidentiality</h2>
+                    <p class="text-text-body leading-relaxed mb-4">Healing by Ritika respects the personal and sensitive nature of information shared during sessions.</p>
+                    <ul class="list-disc pl-5 mb-4 space-y-2 text-text-body leading-relaxed">
+                        <li>Any personal, health-related, emotional, or situational information you share during a consultation or session will be kept strictly confidential and will not be disclosed to any third party without your explicit consent, except where required by law, court order, or to prevent harm to yourself or others.</li>
+                        <li>Anonymised or de-identified experiences may occasionally be referenced in testimonials, case studies, or educational content, but only with your prior explicit permission.</li>
+                        <li>Please refer to our Privacy Policy for full details on how your personal data is collected, used, and protected.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">12. Intellectual Property</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>All content on the Healing by Ritika website and associated social media pages - including but not limited to text, graphics, logos, session frameworks, course materials, videos, guided meditations, e-books, and downloadable resources - is the exclusive intellectual property of Ritika Chandak / Healing by Ritika, unless otherwise stated.</li>
+                        <li>You may not copy, reproduce, distribute, resell, or repurpose any content, session recordings, or materials for commercial or public use without prior written permission.</li>
+                        <li>Any session recordings, notes, or materials provided to you are for your personal, non-commercial use only.</li>
+                        <li>Testimonials shared with us may be used, in whole or part, for marketing and promotional purposes across our website and social media, unless you request otherwise in writing.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">13. Website Use & Acceptable Conduct</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>You agree to use this website only for lawful purposes and in a manner that does not infringe the rights of, restrict, or inhibit the use of the site by any third party.</li>
+                        <li>You must not attempt to gain unauthorised access to any part of the website, its servers, or any systems or networks connected to it.</li>
+                        <li>Any misuse, harassment, abusive communication, or disrespectful conduct toward the Practitioner or her team may result in immediate termination of services without refund.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">14. Testimonials & Results Disclaimer</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Testimonials, reviews, and success stories shared on our website or social media reflect individual client experiences and are not a guarantee, promise, or warranty that you will achieve the same or similar results. Every individual's circumstance, energy, and receptivity are different.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">15. Limitation of Liability</h2>
+                    <p class="text-text-body leading-relaxed mb-4">To the fullest extent permitted by applicable law:</p>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Healing by Ritika and Ritika Chandak shall not be held liable for any direct, indirect, incidental, special, consequential, or exemplary damages arising from your use of, or inability to use, our Services or website, including but not limited to loss of income, emotional distress, or health-related outcomes.</li>
+                        <li>Our Services are provided on an "as-is" and "as-available" basis, without warranties of any kind, whether express or implied, regarding specific outcomes, cures, or results.</li>
+                        <li>Our total aggregate liability for any claim arising out of or relating to these Terms or the Services shall not exceed the total amount paid by you for the specific session or package giving rise to the claim.</li>
+                        <li>Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable law, including liability for death or personal injury caused by gross negligence or wilful misconduct.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">16. Indemnification</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        You agree to indemnify, defend, and hold harmless Ritika Chandak, Healing by Ritika, and its representatives from and against any claims, liabilities, damages, losses, and expenses, including reasonable legal fees, arising out of or in any way connected with your misuse of the Services, your breach of these Terms, or your violation of any applicable law or third-party rights.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">17. Third-Party Links & Services</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Our website may contain links to third-party websites, payment gateways, scheduling tools, or social media platforms. We do not control and are not responsible for the content, policies, or practices of any third-party sites. Your interactions with such third parties are governed by their own terms and privacy policies.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">18. Force Majeure</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Healing by Ritika shall not be held responsible for any delay, failure to perform, or interruption of Services caused by circumstances beyond our reasonable control, including but not limited to internet or technical outages, natural disasters, illness, government restrictions, or other events of force majeure.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">19. Governing Law & Jurisdiction</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        These Terms shall be governed by and construed in accordance with the laws of India, without regard to its conflict of law principles. Any disputes arising out of or in connection with these Terms or the Services shall be subject to the exclusive jurisdiction of the courts of India, regardless of the Client's country of residence.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">20. Dispute Resolution</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>In the event of any dispute, disagreement, or concern regarding our Services, we encourage you to first contact us directly at the email provided below, so that we may attempt to resolve the matter amicably within a reasonable time frame.</li>
+                        <li>If a dispute cannot be resolved informally within 30 days, both parties agree to attempt resolution through mediation or arbitration before pursuing formal legal proceedings, to the extent permitted by applicable law.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">21. Modifications to These Terms</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Healing by Ritika reserves the right to update, amend, or modify these Terms at any time, at our sole discretion, to reflect changes in our Services, business practices, or legal requirements. Any changes will be posted on this page with a revised "Last Updated" date. Your continued use of our Services or website after such changes constitutes your acceptance of the revised Terms.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">22. Severability</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        If any provision of these Terms is found to be invalid, illegal, or unenforceable by a court of competent jurisdiction, the remaining provisions shall continue in full force and effect.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">23. Entire Agreement</h2>
+                    <p class="text-text-body leading-relaxed mb-6">
+                        These Terms, together with our Privacy Policy and any specific written agreements between you and Healing by Ritika, constitute the entire agreement between you and us regarding the Services, superseding any prior agreements or understandings.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">24. Contact Us</h2>
+                    <p class="text-text-body leading-relaxed mb-4">If you have any questions, concerns, or requests regarding these Terms & Conditions, please contact us at:</p>
+                    <p class="text-text-body leading-relaxed font-medium mt-4 mb-10">
+                        Healing by Ritika<br>
+                        Attn: Ritika Chandak<br>
+                        Email: <a href="mailto:hello@healingbyritika.com" class="text-[var(--color-brand-primary)] hover:underline">hello@healingbyritika.com</a><br>
+                        Website: <a href="https://www.healingbyritika.com" class="text-[var(--color-brand-primary)] hover:underline">www.healingbyritika.com</a><br>
+                        Phone/WhatsApp: <a href="https://wa.me/919831479979" class="text-[var(--color-brand-primary)] hover:underline">+91-9831479979</a>
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative overflow-hidden pt-12 md:pt-16 pb-8">
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="assets/images/footer%20bg.mp4" type="video/mp4">
+        </video>
+        <!-- Overlay to maintain text readability and design -->
+        <div class="absolute inset-0 w-full h-full bg-[#CFE7C6]/90 z-0"></div>
+
+        <!-- Newsletter Row -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 mb-16 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <!-- Heading -->
+                <h3 class="text-text-heading text-2xl font-bold whitespace-nowrap">Subscribe to our Newsletter</h3>
+
+                <!-- Input Form -->
+                <form class="flex w-full max-w-md relative items-center">
+                    <input type="email" placeholder="Your Email*" required
+                        class="w-full rounded-full pl-6 pr-14 py-3 focus:outline-none shadow-sm text-text-body bg-white border border-transparent focus:border-[var(--color-brand-primary)]">
+                    <button type="submit"
+                        class="absolute right-1 w-10 h-10 bg-white hover:bg-gray-50 flex items-center justify-center rounded-full text-[var(--color-brand-primary)] transition-colors shadow-sm">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/healingbyritika?igsh=N3hmN3VvNTJ5OXk=" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/18ttCs8uZZ/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://youtube.com/@healingbyritika?si=h9qwGGLhNoskWufW" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://x.com/healingbyritika" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/healingbyritika/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3-Column Layout -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 mb-12 relative z-10">
+
+            <!-- Column 1: Logo & Contact Info -->
+            <div class="md:col-span-5">
+                <a href="index.html" class="flex items-center gap-3 mb-6">
+                    <div
+                        class="w-12 h-12 bg-surface-base rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                        <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="font-normal text-2xl text-text-heading">HealingbyRitika</span>
+                </a>
+                <p class="text-text-body mb-6 max-w-sm">
+                    Empowering your journey to holistic well-being through personalized healing practices and spiritual
+                    guidance. <br> Office Timings :"We are open all days of the Week"
+                </p>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">DC Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064, India</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">+91 98314 79979</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">hello@healingbyritika.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div class="md:col-span-4">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Services</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="services/physical-healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Physical Healing</a></li>
+                    <li><a href="services/Emotional & Mental Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Emotional & Mental Healing</a>
+                    </li>
+                    <li><a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Anxiety & Stress Relief</a></li>
+                    <li><a href="services/Prosperity & Business Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Prosperity & Business Healing</a>
+                    </li>
+                    <li><a href="services/Psychic Protection.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Psychic Protection</a></li>
+                    <li><a href="services/Relationship Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Relationship Healing</a></li>
+                    <li><a href="services/Space Clearing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Space Clearing</a></li>
+                    <li><a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Aura & Chakra Balancing</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Useful Links -->
+            <div class="md:col-span-3">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Useful Links</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="about.html" class="text-sm hover:text-brand-primary transition-colors">About Us</a>
+                    </li>
+                    <li><a href="blog.html" class="text-sm hover:text-brand-primary transition-colors">Blog</a></li>
+                    <li><a href="faq.html" class="text-sm hover:text-brand-primary transition-colors">FAQs</a></li>
+
+                    <li><a href="sitemap.html" class="text-sm hover:text-brand-primary transition-colors">Sitemap</a>
+                    </li>
+                    <li><a href="privacy-policy.html" class="text-sm hover:text-brand-primary transition-colors">Privacy
+                            Policy</a></li>
+                    <li><a href="terms.html" class="text-sm hover:text-brand-primary transition-colors">Terms &
+                            Conditions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+                <!-- Disclaimer -->
+        <div class="bg-[#FFF9EA] py-4 px-4 md:px-8 text-center text-sm text-text-body relative z-10">
+            <div class="max-w-7xl mx-auto">
+                Disclaimer - Please note that Healing By Ritika is not a crisis support service, suicide helpline, medical, psychiatric, or psychological establishment. If you are experiencing thoughts of suicide or a mental health crisis, please contact a suicide helpline or emergency services immediately. For medical or psychiatric emergencies, please visit your nearest hospital.
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-100 py-6 relative z-10">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-text-body text-center md:text-left">
+                    &copy; 2026 Healing by Ritika. All rights reserved. | Developed by <a href="http://sudippalodhi.in" target="_blank" class="hover:text-brand-primary transition-colors">Sudip Palodhi</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919831479979" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
+
+

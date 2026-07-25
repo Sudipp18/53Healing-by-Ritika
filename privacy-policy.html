@@ -1,0 +1,456 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Healing by Ritika</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/logo ritika.jpeg">
+    <!-- Tailwind via CDN with config loaded -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': 'var(--color-brand-primary)',
+                        'brand-primary-dark': 'var(--color-brand-primary-dark)',
+                        'surface-base': 'var(--color-surface-base)',
+                        'surface-card': 'var(--color-surface-card)',
+                        'text-heading': 'var(--color-text-heading)',
+                        'text-body': 'var(--color-text-body)',
+                        'accent-gold': 'var(--color-accent-gold)',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 10px 40px -10px rgba(31, 87, 71, 0.08)',
+                    },
+                    borderRadius: {
+                        'card': '1.5rem',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-surface-base text-text-body font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="header-sticky">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between relative">
+            <!-- Logo & Site Name -->
+            <a href="index.html" class="flex items-center gap-3 md:gap-4">
+                <div
+                    class="w-14 h-14 md:w-16 md:h-16 bg-surface-card rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                    <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain p-1"
+                        onerror="this.style.display='none'">
+                </div>
+                <span class="font-normal text-xl md:text-2xl text-text-heading">Healing by Ritika</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <!-- Services Dropdown -->
+                <div class="dropdown">
+                    <button class="nav-link flex items-center gap-1 focus:outline-none">
+                        Services <i class="fa-solid fa-chevron-down text-xs ml-1"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="services/physical-healing.html" class="dropdown-item">Physical Healing</a>
+                        <a href="services/Emotional & Mental Healing.html" class="dropdown-item">Emotional & Mental
+                            Healing</a>
+                        <a href="services/Anxiety & Stress Relief.html" class="dropdown-item">Anxiety & Stress
+                            Relief</a>
+                        <a href="services/Prosperity & Business Healing.html" class="dropdown-item">Prosperity &
+                            Business
+                            Healing</a>
+                        <a href="services/Psychic Protection.html" class="dropdown-item">Psychic Protection</a>
+                        <a href="services/Relationship Healing.html" class="dropdown-item">Relationship Healing</a>
+                        <a href="services/Space Clearing.html" class="dropdown-item">Space Clearing</a>
+                        <a href="services/Aura & Chakra Balancing.html" class="dropdown-item">Aura & Chakra
+                            Balancing</a>
+                    </div>
+                </div>
+
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+
+            <!-- Book A Session Button -->
+            <div class="hidden md:block">
+                <a href="#contact-form-section"
+                    class="btn-secondary !font-normal hover:!bg-[var(--color-brand-primary)] hover:!text-white transition-colors duration-300">
+                    Book A Session <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="hamburger-btn" class="md:hidden text-2xl text-text-heading focus:outline-none z-50">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-white z-40 transform translate-x-full transition-transform duration-300 pt-24 px-6 overflow-y-auto hidden md:hidden flex-col gap-6 text-lg">
+            <a href="index.html" class="text-text-heading font-medium">Home</a>
+            <a href="about.html" class="text-text-heading font-medium">About Us</a>
+            
+            <div class="border-t border-gray-100 pt-4">
+                <span class="text-text-heading font-medium mb-4 block">Services</span>
+                <div class="flex flex-col gap-3 pl-4 text-base">
+                    <a href="services/physical-healing.html" class="text-text-body">Physical Healing</a>
+                    <a href="services/Emotional & Mental Healing.html" class="text-text-body">Emotional & Mental Healing</a>
+                    <a href="services/Anxiety & Stress Relief.html" class="text-text-body">Anxiety & Stress Relief</a>
+                    <a href="services/Prosperity & Business Healing.html" class="text-text-body">Prosperity & Business Healing</a>
+                    <a href="services/Psychic Protection.html" class="text-text-body">Psychic Protection</a>
+                    <a href="services/Relationship Healing.html" class="text-text-body">Relationship Healing</a>
+                    <a href="services/Space Clearing.html" class="text-text-body">Space Clearing</a>
+                    <a href="services/Aura & Chakra Balancing.html" class="text-text-body">Aura & Chakra Balancing</a>
+                </div>
+            </div>
+
+            <a href="blog.html" class="text-text-heading font-medium border-t border-gray-100 pt-4">Blog</a>
+            <a href="contact.html" class="text-text-heading font-medium border-t border-gray-100 pt-4">Contact Us</a>
+            
+            <a href="#contact-form-section" class="btn-primary text-center mt-4">Book A Session</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Page Banner -->
+        <section class="relative bg-[#FFF9EB] py-16 md:py-24 overflow-hidden">
+            <!-- Wavy bottom SVG -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+                <svg class="relative block w-full h-[40px] md:h-[60px]" data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path
+                        d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,115.35,192.11,98.68,237.45,86.29,279.73,71.21,321.39,56.44Z"
+                        fill="#FFFFFF"></path>
+                </svg>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 md:px-8 relative z-10 text-center">
+                <h1
+                    class="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--color-brand-primary)] mb-4 font-heading">
+                    Privacy Policy</h1>
+                <div class="flex items-center justify-center gap-2 text-sm md:text-base font-medium text-text-body">
+                    <a href="index.html" class="hover:text-[var(--color-brand-primary)] transition-colors">Home</a>
+                    <span class="text-gray-400">/</span>
+                    <span class="text-[var(--color-brand-primary)]">Privacy Policy</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy Policy Content Section -->
+        <section class="section-container pt-12 md:pt-16 pb-16 md:pb-24 min-h-[50vh]">
+            <div class="max-w-[800px] mx-auto px-4 md:px-8 prose-container">
+                <div class="content-wrapper">
+                    <p class="mb-6 text-sm text-gray-500">
+                        <strong>Effective Date:</strong> 01.01.2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> 22.07.2026
+                    </p>
+
+                    <p class="text-text-body leading-relaxed mb-6">
+                        Healing by Ritika ("we," "us," "our"), owned and operated by Ritika Chandak, is committed to protecting the privacy of every person who visits our website or engages with our energy healing services ("you," "your," "Client"). This Privacy Policy explains what personal information we collect, why we collect it, how we use and protect it, and the rights you have over your information. As our clients join us from countries around the world, this Policy has been drafted with reference to internationally recognised privacy principles, including the EU General Data Protection Regulation (GDPR), so that your data is handled with a consistently high standard of care regardless of where you live.
+                    </p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">1. Information We Collect</h2>
+
+                    <h3 class="text-lg md:text-xl font-medium text-text-heading mt-6 mb-3">1.1 Information You Provide Directly</h3>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Full name, email address, phone/WhatsApp number, and country of residence.</li>
+                        <li>Date of birth and, where relevant to your session (e.g., certain readings or chakra work), time and place of birth.</li>
+                        <li>Health, emotional, relationship, career, or personal background information you choose to share before or during a session, to the extent necessary to provide the Services.</li>
+                        <li>Payment-related information such as billing name, billing address, and transaction reference (your full card or bank details are collected and processed directly by our third-party payment processors, not stored by us).</li>
+                        <li>Any messages, emails, or forms you submit to us, including booking forms, intake forms, and testimonials.</li>
+                    </ul>
+
+                    <h3 class="text-lg md:text-xl font-medium text-text-heading mt-6 mb-3">1.2 Information Collected Automatically</h3>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Technical information such as IP address, browser type, device type, operating system, and general location (city/country level).</li>
+                        <li>Usage data such as pages visited, time spent on the website, referring website, and click patterns, collected via cookies and analytics tools.</li>
+                    </ul>
+
+                    <h3 class="text-lg md:text-xl font-medium text-text-heading mt-6 mb-3">1.3 Information from Third Parties</h3>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>If you interact with us through Instagram, Facebook, LinkedIn, or similar platforms, we may receive limited information (such as your public profile name and message content) as permitted by that platform's own privacy policy.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">2. How We Use Your Information</h2>
+                    <p class="text-text-body leading-relaxed mb-4">We use the personal information we collect to:</p>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>Schedule, prepare for, and deliver your energy healing sessions, readings, or programs.</li>
+                        <li>Communicate with you regarding bookings, confirmations, rescheduling, and follow-ups.</li>
+                        <li>Process payments and maintain accurate billing and transaction records.</li>
+                        <li>Personalise your healing experience based on the background you have shared with us.</li>
+                        <li>Send you newsletters, spiritual insights, offers, or updates, where you have opted in to receive marketing communications.</li>
+                        <li>Improve our website, content, and Services based on aggregated, anonymised usage patterns.</li>
+                        <li>Comply with applicable legal, tax, accounting, or regulatory obligations.</li>
+                        <li>Protect the safety, rights, and property of our clients, our practice, and the public.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">3. Legal Basis for Processing (For Clients in the EU/EEA and UK)</h2>
+                    <p class="text-text-body leading-relaxed mb-4">Where the GDPR applies to you, we rely on the following legal bases to process your personal data:</p>
+                    <ul class="list-disc pl-5 mb-4 space-y-2 text-text-body leading-relaxed">
+                        <li>Consent - for example, when you opt in to receive our newsletter or marketing communications, or when you share sensitive health-related information for your session.</li>
+                        <li>Performance of a contract - to book and deliver the Services you have requested and to process your payment.</li>
+                        <li>Legitimate interests - to improve our Services, maintain website security, and communicate with existing clients about relevant offerings, provided this does not override your fundamental rights.</li>
+                        <li>Legal obligation - where we are required to retain certain records for tax, accounting, or regulatory purposes.</li>
+                    </ul>
+                    <p class="text-text-body leading-relaxed mb-6">Because some information you may share (such as health-related details) is considered "special category data" under GDPR, we only collect and use this information with your explicit, informed consent, and solely for the purpose of providing your requested session.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">4. Cookies and Similar Tracking Technologies</h2>
+                    <p class="text-text-body leading-relaxed mb-4">Our website uses cookies and similar technologies to improve your browsing experience, understand website traffic, and support marketing efforts.</p>
+                    <ul class="list-disc pl-5 mb-4 space-y-2 text-text-body leading-relaxed">
+                        <li>Essential cookies: necessary for the website to function correctly (e.g., page navigation, booking forms).</li>
+                        <li>Analytics cookies: help us understand how visitors use our website (e.g., Google Analytics), allowing us to improve content and user experience.</li>
+                        <li>Marketing/advertising cookies: used by platforms such as Meta (Facebook/Instagram) or LinkedIn to measure engagement and, where applicable, deliver relevant content.</li>
+                    </ul>
+                    <p class="text-text-body leading-relaxed mb-6">You can control or disable cookies through your browser settings at any time; however, disabling certain cookies may affect the functionality of the website, such as booking forms.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">5. Payment Information</h2>
+                    <p class="text-text-body leading-relaxed mb-6">All payments made through our website or booking links are processed by secure, PCI-DSS-compliant third-party payment gateways (such as Razorpay, PayPal, Stripe, or similar providers). We do not directly collect, view, or store your complete card number, CVV, or banking credentials. These are handled entirely within the secure systems of our payment partners, in accordance with their own privacy and security policies.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">6. How We Share Your Information</h2>
+                    <p class="text-text-body leading-relaxed mb-4">We do not sell, rent, or trade your personal information. We may share limited information only in the following circumstances:</p>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>With trusted third-party service providers who support our operations, such as payment processors, website hosting providers, email/newsletter platforms, and scheduling tools - solely to the extent necessary for them to perform their function, and under confidentiality obligations.</li>
+                        <li>With your explicit consent, such as when you agree to have your testimonial, first name, or experience featured publicly.</li>
+                        <li>Where required by law, regulation, legal process, or governmental request, or to protect the rights, safety, or property of Healing by Ritika, our clients, or the public.</li>
+                        <li>In connection with a business transition, such as a merger, acquisition, or sale of assets, in which case your information may be transferred as part of that transaction, subject to confidentiality safeguards.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">7. International Data Transfers</h2>
+                    <p class="text-text-body leading-relaxed mb-6">As Healing by Ritika serves clients across the USA, UK, Canada, Australia, UAE, Singapore, and other countries, your personal information may be transferred to, stored, and processed in India or in the country where our service providers (such as hosting or payment platforms) operate. Where such transfers occur from the EU/EEA or UK, we take reasonable steps to ensure an adequate level of protection is applied to your data, consistent with recognised safeguards such as standard contractual clauses, where applicable.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">8. Data Security</h2>
+                    <p class="text-text-body leading-relaxed mb-6">We implement reasonable technical and organisational measures to protect your personal information from unauthorised access, alteration, disclosure, or destruction, including secure website hosting, restricted access to client records, and use of reputable, secure third-party platforms for payments and data storage. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">9. Data Retention</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>We retain your personal information only for as long as necessary to fulfil the purposes outlined in this Policy, including providing ongoing Services, maintaining business records, and complying with legal, tax, or accounting obligations.</li>
+                        <li>Session notes and client background information are typically retained for the duration of our working relationship and for a reasonable period afterward, in case you return for further sessions, unless you request earlier deletion.</li>
+                        <li>Where you withdraw consent or request deletion, we will remove or anonymise your personal information within a reasonable timeframe, except where retention is required by law.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">10. Marketing Communications</h2>
+                    <ul class="list-disc pl-5 mb-6 space-y-2 text-text-body leading-relaxed">
+                        <li>We will only send you newsletters, promotional content, or marketing emails if you have explicitly opted in (for example, by subscribing through a form on our website or providing your email for a lead magnet/free resource).</li>
+                        <li>Every marketing email will include a clear and simple option to unsubscribe at any time.</li>
+                        <li>Opting out of marketing communications will not affect service-related communications, such as booking confirmations or session details.</li>
+                    </ul>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">11. Your Privacy Rights</h2>
+                    <p class="text-text-body leading-relaxed mb-4">Depending on your country of residence, you may have some or all of the following rights regarding your personal information:</p>
+                    <ul class="list-disc pl-5 mb-4 space-y-2 text-text-body leading-relaxed">
+                        <li>Right to Access - request a copy of the personal information we hold about you.</li>
+                        <li>Right to Rectification - request correction of inaccurate or incomplete information.</li>
+                        <li>Right to Erasure ("Right to be Forgotten") - request deletion of your personal information, subject to certain legal exceptions.</li>
+                        <li>Right to Restrict Processing - request that we limit how we use your information in certain circumstances.</li>
+                        <li>Right to Data Portability - request your information in a structured, commonly used, machine-readable format.</li>
+                        <li>Right to Object - object to our processing of your information based on legitimate interests or for direct marketing purposes.</li>
+                        <li>Right to Withdraw Consent - withdraw previously given consent at any time, without affecting the lawfulness of processing carried out before withdrawal.</li>
+                        <li>Right to Lodge a Complaint - with your local data protection authority, if you believe your data protection rights have been violated.</li>
+                    </ul>
+                    <p class="text-text-body leading-relaxed mb-6">To exercise any of these rights, please contact us using the details in Section 15 below. We will respond to your request within a reasonable timeframe, and in any event within the period required by applicable law.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">12. Children's Privacy</h2>
+                    <p class="text-text-body leading-relaxed mb-6">Our Services and website are not directed at children under the age of 18. We do not knowingly collect personal information from children. Sessions for minors are only conducted with the informed consent and direct involvement of a parent or legal guardian, who is responsible for the accuracy of any information provided on the minor's behalf. If we become aware that we have inadvertently collected personal information from a child without appropriate parental consent, we will take steps to delete such information promptly.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">13. Third-Party Websites and Services</h2>
+                    <p class="text-text-body leading-relaxed mb-6">Our website may contain links to third-party websites, booking tools, or social media platforms (such as Instagram, Facebook, or LinkedIn). This Privacy Policy does not apply to those third-party sites, and we encourage you to review their respective privacy policies, as we are not responsible for their content or privacy practices.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">14. Changes to This Privacy Policy</h2>
+                    <p class="text-text-body leading-relaxed mb-6">We may update this Privacy Policy from time to time to reflect changes in our practices, Services, or legal requirements. Any changes will be posted on this page with a revised "Last Updated" date. We encourage you to review this Policy periodically. Your continued use of our website or Services after changes are posted constitutes your acknowledgment of the updated Policy.</p>
+
+                    <h2 class="text-xl md:text-2xl font-bold text-text-heading mt-8 mb-4">15. Contact Us</h2>
+                    <p class="text-text-body leading-relaxed mb-4">If you have any questions, concerns, or requests regarding this Privacy Policy or how your personal information is handled, please contact us at:</p>
+                    <p class="text-text-body leading-relaxed font-medium">
+                        Healing by Ritika<br>
+                        Attn: Ritika Chandak (Data Controller)<br>
+                        Email: <a href="mailto:hello@healingbyritika.com" class="text-[var(--color-brand-primary)] hover:underline">hello@healingbyritika.com</a><br>
+                        Website: <a href="https://www.healingbyritika.com" class="text-[var(--color-brand-primary)] hover:underline">www.healingbyritika.com</a><br>
+                        Phone/WhatsApp: <a href="https://wa.me/919831479979" class="text-[var(--color-brand-primary)] hover:underline">+91-9831479979</a>
+                    </p>
+                    <p class="text-text-body leading-relaxed mt-4 mb-10">If you are located in the EU/EEA or UK and believe your data protection rights have not been adequately addressed, you have the right to lodge a complaint with your local supervisory authority.</p>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative overflow-hidden pt-12 md:pt-16 pb-8">
+        <!-- Video Background -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="assets/images/footer%20bg.mp4" type="video/mp4">
+        </video>
+        <!-- Overlay to maintain text readability and design -->
+        <div class="absolute inset-0 w-full h-full bg-[#CFE7C6]/90 z-0"></div>
+
+        <!-- Newsletter Row -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 mb-16 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <!-- Heading -->
+                <h3 class="text-text-heading text-2xl font-bold whitespace-nowrap">Subscribe to our Newsletter</h3>
+
+                <!-- Input Form -->
+                <form class="flex w-full max-w-md relative items-center">
+                    <input type="email" placeholder="Your Email*" required
+                        class="w-full rounded-full pl-6 pr-14 py-3 focus:outline-none shadow-sm text-text-body bg-white border border-transparent focus:border-[var(--color-brand-primary)]">
+                    <button type="submit"
+                        class="absolute right-1 w-10 h-10 bg-white hover:bg-gray-50 flex items-center justify-center rounded-full text-[var(--color-brand-primary)] transition-colors shadow-sm">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-4">
+                    <a href="https://www.instagram.com/healingbyritika?igsh=N3hmN3VvNTJ5OXk=" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/18ttCs8uZZ/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://youtube.com/@healingbyritika?si=h9qwGGLhNoskWufW" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://x.com/healingbyritika" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/healingbyritika/" target="_blank" rel="noopener noreferrer"
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[var(--color-brand-primary)] hover:bg-gray-50 transition-colors shadow-sm">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3-Column Layout -->
+        <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 mb-12 relative z-10">
+
+            <!-- Column 1: Logo & Contact Info -->
+            <div class="md:col-span-5">
+                <a href="index.html" class="flex items-center gap-3 mb-6">
+                    <div
+                        class="w-12 h-12 bg-surface-base rounded-full shadow-sm flex items-center justify-center overflow-hidden">
+                        <img src="assets/images/logo ritika.jpeg" alt="Logo" class="w-full h-full object-contain"
+                            onerror="this.style.display='none'">
+                    </div>
+                    <span class="font-normal text-2xl text-text-heading">HealingbyRitika</span>
+                </a>
+                <p class="text-text-body mb-6 max-w-sm">
+                    Empowering your journey to holistic well-being through personalized healing practices and spiritual
+                    guidance. <br> Office Timings :"We are open all days of the Week"
+                </p>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">DC Block, Sector 1, Bidhannagar, Kolkata, West Bengal 700064, India</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">+91 98314 79979</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-primary w-4 text-center"></i>
+                        <span class="text-sm">hello@healingbyritika.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div class="md:col-span-4">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Services</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="services/physical-healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Physical Healing</a></li>
+                    <li><a href="services/Emotional & Mental Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Emotional & Mental Healing</a>
+                    </li>
+                    <li><a href="services/Anxiety & Stress Relief.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Anxiety & Stress Relief</a></li>
+                    <li><a href="services/Prosperity & Business Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Prosperity & Business Healing</a>
+                    </li>
+                    <li><a href="services/Psychic Protection.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Psychic Protection</a></li>
+                    <li><a href="services/Relationship Healing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Relationship Healing</a></li>
+                    <li><a href="services/Space Clearing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Space Clearing</a></li>
+                    <li><a href="services/Aura & Chakra Balancing.html"
+                            class="text-sm hover:text-brand-primary transition-colors">Aura & Chakra Balancing</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Useful Links -->
+            <div class="md:col-span-3">
+                <h4 class="font-bold text-lg text-text-heading mb-6">Useful Links</h4>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="about.html" class="text-sm hover:text-brand-primary transition-colors">About Us</a>
+                    </li>
+                    <li><a href="blog.html" class="text-sm hover:text-brand-primary transition-colors">Blog</a></li>
+                    <li><a href="faq.html" class="text-sm hover:text-brand-primary transition-colors">FAQs</a></li>
+
+                    <li><a href="sitemap.html" class="text-sm hover:text-brand-primary transition-colors">Sitemap</a>
+                    </li>
+                    <li><a href="privacy-policy.html" class="text-sm hover:text-brand-primary transition-colors">Privacy
+                            Policy</a></li>
+                    <li><a href="terms.html" class="text-sm hover:text-brand-primary transition-colors">Terms &
+                            Conditions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+                <!-- Disclaimer -->
+        <div class="bg-[#FFF9EA] py-4 px-4 md:px-8 text-center text-sm text-text-body relative z-10">
+            <div class="max-w-7xl mx-auto">
+                Disclaimer - Please note that Healing By Ritika is not a crisis support service, suicide helpline, medical, psychiatric, or psychological establishment. If you are experiencing thoughts of suicide or a mental health crisis, please contact a suicide helpline or emergency services immediately. For medical or psychiatric emergencies, please visit your nearest hospital.
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-100 py-6 relative z-10">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-text-body text-center md:text-left">
+                    &copy; 2026 Healing by Ritika. All rights reserved. | Developed by <a href="http://sudippalodhi.in" target="_blank" class="hover:text-brand-primary transition-colors">Sudip Palodhi</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919831479979" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
+
+
+
